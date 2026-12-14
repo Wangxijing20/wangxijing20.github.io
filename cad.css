@@ -55,7 +55,7 @@
 .cad #further > figure, .cad .figurepair { max-width: 990px; margin: 28px auto 0; }
 .cad .figurepair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; align-items: end; }
 .cad #further figcaption { text-align: center; margin-top: 12px; }
-.cad #further > figure:last-child button { max-width: 590px; margin: auto; }
+.cad #further > figure:last-child button { max-width: 450px; margin: auto; }
 .cad .source { font-size: 13px; }
 @media (max-width: 780px) {
   .cad section { padding: 34px 0; }
@@ -76,5 +76,3 @@
   .cad thead span { display: block; }
   .cad #further > figure:last-child button { width: 82%; }
 }
-
-.cad {--accent:#426a64; background:#fff;} .cad figure {margin:0;} .cad .figurepair figure button {height:290px;} .cad .figurepair figure img {width:100%;height:100%;object-fit:contain;} .cad #further > figure:first-of-type { max-width: 850px; } .cad .figurepair {align-items:start;} @media(max-width:780px){.cad .figurepair figure button{height:auto;}.cad .figurepair figure img{height:auto;}.cad {padding-inline:0;}}

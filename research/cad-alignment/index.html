@@ -3,14 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
+  
   <script defer src="/viewer.js"></script>
   <meta name="theme-color" content="#ffffff">
   <title>CAD-Alignment · Xijing Wang</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="/site.css">
-  <link rel="stylesheet" href="/cad.css">
-  <script defer src="/cad.js"></script>
 </head>
 <body>
   <dialog aria-label="Figure viewer"><div class="zoom-tools"><button aria-label="Zoom out">−</button><button aria-label="Zoom in">+</button><button>Close</button></div><div class="zoom-area" tabindex="0"></div></dialog>
@@ -23,13 +21,14 @@
       </nav>
     </header>
     <main id="content" tabindex="-1"><article class="cad" data-research-project="cad-alignment">
-
+    <link rel="stylesheet" href="/cad.css">
+    <script defer src="/cad.js"></script>
     <a class="back-link" href="/">← Back to Research</a>
     <div class="cad-title">
-      
+      <div class="kicker">Spatial Intelligence · Multimodal Learning</div>
       <h1>CAD-Alignment</h1>
       <p class="subtitle">Geometry-Aware Multimodal Learning for CAD Drawings</p>
-      <p class="cap">Xijing Wang · Tsinghua University</p>
+      <p class="cap">Tsinghua University · Research project</p>
     </div>
     <div class="hero-atlas">
     <div><h3>(a) Architectural CAD</h3><div class="atlas-row">
@@ -50,16 +49,16 @@
     <img src="/media/cad/I-BCN-30.svg" alt="Shaft Support · BCN3D Sigmax R19" draggable="false">
     </button><figcaption><b>Shaft Support</b><span>BCN3D Sigmax R19</span></figcaption></figure>
     </div></div></div>
-    <p class="cap">Fig. 1. Architectural drawing set (Amatect) and factory engineering drawings (BCN3D). Click a sheet to enlarge.</p>
+    <p class="cap">Fig. 1. Architectural drawing set (Amatect) and factory engineering drawings (BCN3D). Click a sheet to view its original detail.</p>
     <section id="abstract"><div><h2>Abstract</h2>
       <p>CAD drawings encode geometry, spatial relationships and visual semantics through complementary representations. CAD-Alignment investigates graph and raster representations for alignment with natural language. The research combines geometric structure with visual features through learned fusion and evaluates bidirectional CAD–text retrieval.</p>
     </div></section>
     <section id="dataset"><h2>Dataset Overview</h2>
       <p>External drawing sources used for the geometry illustrations and interactive inspection.</p>
       <div class="dataset-grid"><figure><button class="zoom-figure" aria-label="Enlarge Architectural working drawings">
-    <img src="/media/cad/A-A1.2.svg" alt="Architectural working drawings" draggable="false">
+    <img src="/media/cad/A-A1.2.jpg" alt="Architectural working drawings" draggable="false">
     </button><figcaption><b>Architectural working drawings</b><span>Amatect · Virginia’s Farmhouse · plans, elevations, sections and details · PDF</span><a href="https://commons.wikimedia.org/wiki/File:Farmhouse_Drawing_Set_V-001.pdf">Source · CC BY-SA 3.0</a></figcaption></figure><figure><button class="zoom-figure" aria-label="Enlarge Mechanical manufacturing drawings">
-    <img src="/media/cad/I-BCN-07.svg" alt="Mechanical manufacturing drawings" draggable="false">
+    <img src="/media/cad/I-BCN-07.jpg" alt="Mechanical manufacturing drawings" draggable="false">
     </button><figcaption><b>Mechanical manufacturing drawings</b><span>BCN3D Sigmax R19 · dimensioned parts, assemblies and sections · PDF</span><a href="https://github.com/BCN3D/BCN3DSigmaxR19">Source · CERN OHL v1.2</a></figcaption></figure><figure><button class="zoom-figure" aria-label="Enlarge Native CAD geometry">
     <img src="/media/cad/I-ORLA.svg" alt="Native CAD geometry" draggable="false">
     </button><figcaption><b>Native CAD geometry</b><span>OrlaMechCAD-Nano · slotted rib bracket · DWG / DXF</span><a href="https://huggingface.co/datasets/OrlaLabs/OrlaMechCAD-Nano">Source · CC BY-NC 4.0</a></figcaption></figure></div>
@@ -71,7 +70,7 @@
         <div><div>Raster encoder</div><div>Graph encoder</div><span>↓</span><div class="fusion">Graph–raster fusion</div></div>
         <div><div>Text encoder</div><span>↕</span><div>CAD–language alignment</div></div>
       </div>
-      <p class="cap">Fig. 2. Graph–raster fusion and CAD–language alignment.</p>
+      <p class="cap">Fig. 2. Summary schematic redrawn from the project method record.</p>
     </section>
     <section id="geometry">
     <h2>Interactive Geometry Analysis</h2>
@@ -120,9 +119,9 @@
     </button><figcaption>Fig. 6. Measured cross-section and compensated geometry from the archived constructive CAD experiment.</figcaption></figure>
     </section>
     <section class="source"><h2>Sources</h2>
-      <p><a href="https://commons.wikimedia.org/wiki/File:Farmhouse_Drawing_Set_V-001.pdf">Amatect (Jay Osborne), Virginia’s Farmhouse, 2015</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Sheets A1.2, A3.0 and A4.2 rendered from PDF to SVG under the same license.</p>
-      <p><a href="https://github.com/BCN3D/BCN3DSigmaxR19">BCN3D Sigmax R19</a> · <a href="https://github.com/BCN3D/BCN3DSigmaxR19/blob/master/LICENSE">CERN OHL v1.2</a>. PDF engineering sheets rendered to SVG on 2026-12-14 by Xijing Wang; geometry and original title blocks unchanged. <a href="/media/cad/BCN3D-NOTICE.txt">Documentation, original PDFs and licence</a>.</p>
-      <p><a href="https://huggingface.co/datasets/OrlaLabs/OrlaMechCAD-Nano">OrlaLabs, OrlaMechCAD-Nano, v1.0.0</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. DXF layout rendered to SVG for noncommercial academic illustration. Source block entities transformed to model coordinates for endpoint adjacency analysis.</p>
+      <p><a href="https://commons.wikimedia.org/wiki/File:Farmhouse_Drawing_Set_V-001.pdf">Amatect (Jay Osborne), Virginia’s Farmhouse, 2015</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Sheets A1.2, A3.0 and A4.2 rendered from PDF to SVG and JPEG under the same license.</p>
+      <p><a href="https://github.com/BCN3D/BCN3DSigmaxR19">BCN3D Sigmax R19</a> · <a href="https://github.com/BCN3D/BCN3DSigmaxR19/blob/master/LICENSE">CERN OHL v1.2</a>. Engineering sheets rendered to SVG and JPEG on 2026-12-14 with original title blocks and notices.</p>
+      <p><a href="https://huggingface.co/datasets/OrlaLabs/OrlaMechCAD-Nano">OrlaLabs, OrlaMechCAD-Nano, v1.0.0</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. DXF layout rendered to SVG. Source block entities transformed to model coordinates for endpoint adjacency analysis.</p>
       <p>Experiment table: CAD-Alignment archived joint image–graph report. Further investigations: original archived CAD scientific figures.</p>
     </section>
   </article></main>
