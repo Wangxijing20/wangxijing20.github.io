@@ -19,11 +19,12 @@ if (ctx) {
   root.querySelector('.cloud-description').hidden = true;
   root.querySelector('.cloud-tools').hidden = canvas.hidden = false;
   const clouds = JSON.parse(document.getElementById('cloud-data').textContent);
-  const select = root.querySelector('select');
+  const samples = root.querySelectorAll('.cloud-samples button');
+  let selected = 0;
   let yaw, pitch, scale;
   function draw() {
     const w = canvas.width, h = canvas.height;
-    const points = clouds[select.selectedIndex];
+    const points = clouds[selected];
     const a = Math.cos(yaw), b = Math.sin(yaw), c = Math.cos(pitch), d = Math.sin(pitch);
     const size = Math.min(w,h)*scale*.39;
     const pixel = Math.max(1,h/380);
@@ -38,10 +39,18 @@ if (ctx) {
   }
   function reset() { yaw=-.55; pitch=.32; scale=1; draw(); }
   function zoom(factor) { scale=Math.max(.35, Math.min(5,scale*factor)); draw(); }
-  const [minus,plus,home] = root.querySelectorAll('.cloud-tools button');
+  const [minus,plus,home] = root.querySelectorAll('.cloud-tools > button');
   minus.onclick=()=>zoom(.8);
   plus.onclick=()=>zoom(1.25);
-  home.onclick=select.onchange=reset;
+  home.onclick=reset;
+  samples.forEach((button,index)=>{
+    button.onclick=()=>{
+      samples[selected].setAttribute('aria-pressed','false');
+      selected=index;
+      button.setAttribute('aria-pressed','true');
+      reset();
+    };
+  });
   // A touch drag can suppress Chrome's next compatibility click.
   home.onpointerup=e=>{ if (e.pointerType==='touch') reset(); };
   let lastX, lastY;
