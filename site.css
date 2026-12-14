@@ -130,7 +130,8 @@ nav a[aria-current="page"]::after {
 .triptych img { object-fit: contain; }
 .research-columns .media { aspect-ratio: 4 / 3; }
 .project--palxrobot .media, .project--gaze2guide .media { aspect-ratio: 3 / 2; }
-.project--cad-alignment .media { aspect-ratio: 5 / 4; }
+.project--cad-alignment .media { aspect-ratio: 5 / 4; background: #fff; }
+.project--cad-alignment .media img { background: #fff; filter: grayscale(1); }
 .project--cad-alignment .media img, .project--gaze2guide .media img { object-fit: contain; }
 
 .footer {
