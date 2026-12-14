@@ -25,16 +25,39 @@
     <p class="field">Human–Computer Interaction</p>
     <h1>Gaze2Guide</h1>
     <p class="detail-subtitle">Gaze and spatial intent in museums</p>
-    <p class="detail-copy">Studies gaze and exhibit transitions to inform guidance.</p>
+    <p class="detail-copy">How can a museum guide anticipate which exhibit a visitor will approach next? Gaze2Guide studies how attention shifts between exhibits and how a robot could use those shifts to plan its next move.</p>
 
     <section class="evidence" aria-labelledby="evidence-heading">
-      <h2 id="evidence-heading">Exhibit Transition Graphs</h2>
-      <p class="detail-copy">The directed graphs map sample transitions between exhibits in the Tsinghua and Osaka museum datasets. Nodes represent exhibits and arrows indicate transition direction.</p>
+      <h2 id="evidence-heading">Human Gaze and Spatial Behavior</h2>
+      <p class="detail-copy">A wearable eye tracker records where visitors look as they move through a gallery. Aligning gaze with the scene turns a sequence of fixations into a record of attention across exhibits.</p>
       <div class="evidence-grid">
-        <figure><button type="button" class="zoom-figure" aria-label="Enlarge Tsinghua and Osaka exhibit-transition graphs"><img draggable="false" src="/media/gaze-transitions.webp" alt="Two directed graphs showing sample transitions between labeled museum exhibits" width="2771" height="1448" loading="lazy" decoding="async"></button><figcaption>Sample exhibit-transition graphs for Tsinghua and Osaka.</figcaption></figure>
+        <figure><button type="button" class="zoom-figure" aria-label="Enlarge Tsinghua and Osaka exhibit-transition graphs"><img draggable="false" src="/media/gaze-transitions.webp" alt="Two directed graphs showing sample transitions between labeled museum exhibits" width="2771" height="1448" loading="lazy" decoding="async"></button><figcaption>Sample exhibit-transition graphs for Tsinghua and Osaka. Each node represents an exhibit. Arrows follow the direction of observed transitions.</figcaption></figure>
       </div>
 
-
+      <div class="evidence gaze-analysis">
+    <style>
+      [data-research-project="gaze2guide"] .zoom-figure img { background:white }
+      .gaze-analysis { display:grid; grid-template-columns:minmax(0, 480px) minmax(0, 1fr); gap:clamp(32px,6vw,96px); align-items:center; padding-top:36px }
+      .gaze-analysis video { width:100%; height:auto; display:block; border-radius:8px }
+      .gaze-analysis section + section { margin-top:36px }
+      @media(max-width:900px){ .gaze-analysis { grid-template-columns:1fr; gap:28px } .gaze-analysis figure { max-width:440px; margin:auto } }
+    </style>
+    <figure>
+      <video controls controlslist="nodownload" draggable="false" playsinline preload="metadata" width="1080" height="1080" poster="/media/gaze-focus.webp" aria-label="Close views of the Tsinghua and Osaka exhibit graphs" src="/media/gaze-detail.mp4"></video>
+      <figcaption>Exhibit transitions in detail · Tsinghua (0:00) and Osaka (0:06). The view moves across each graph to show how paths branch.</figcaption>
+    </figure>
+    <div>
+      <section>
+        <h2>Spatial Intent Prediction</h2>
+        <p class="detail-copy">Several paths can lead away from the same exhibit. In the Osaka graph, for example, multiple paths meet at OS-A16. Which exhibit will draw the visitor’s attention next?</p>
+        <p class="detail-copy">Gaze2Guide uses the order in which a visitor looks at exhibits to frame a prediction task. Given the path so far, which exhibit will draw their attention next?</p>
+      </section>
+      <section>
+        <h2>Robot Guidance Simulation</h2>
+        <p class="detail-copy">In a simulated gallery, the predicted exhibit gives the robot a destination for its next guidance decision. The simulation explores how a guide could adapt its route as the visitor’s attention shifts.</p>
+      </section>
+    </div>
+  </div>
     </section>
 
   </article></main>
