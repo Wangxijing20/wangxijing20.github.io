@@ -1,0 +1,80 @@
+.cad { max-width: 1144px; margin: auto; font-size: 16px; line-height: 1.65; color: #333; --rule: #e5e7eb; }
+.cad .back-link { margin: 20px 0 0; font-size: 14px; }
+.cad a { color: var(--accent); }
+.cad a:hover { text-decoration: underline; }
+.cad h1, .cad h2, .cad h3 { color: #111; font-weight: 600; }
+.cad h1 { font-size: 54px; letter-spacing: -2.6px; margin: 12px 0; }
+.cad h2 { font-size: 30px; letter-spacing: -.6px; margin-bottom: 18px; }
+.cad h3 { font-size: 15px; margin-bottom: 10px; letter-spacing: normal; }
+.cad p { margin-bottom: 18px; }
+.cad-title { text-align: center; padding: 12px 0 30px; }
+.cad .subtitle { font-size: 23px; }
+.cad .kicker { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
+.cad .cap, .cad figcaption { font-size: 13px; line-height: 1.5; color: #626262; }
+.cad figcaption, .cad p.cap { margin-top: 10px; }
+.cad section { padding: 48px 0; border-top: 1px solid var(--rule); }
+.cad #abstract > div { max-width: 950px; margin: auto; }
+.cad img { display: block; width: 100%; height: auto; }
+.cad .hero-atlas { display: grid; gap: 18px; }
+.cad .atlas-row, .cad .dataset-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; }
+.cad .atlas-row img, .cad .dataset-grid img { height: 210px; padding: 3px; object-fit: contain; border: 1px solid var(--rule); }
+.cad figcaption span { display: block; }
+.cad .dataset-grid { gap: 18px; }
+.cad .dataset-grid img { height: 230px; padding: 6px; }
+.cad .dataset-grid b { font-size: 15px; color: #171717; }
+.cad .dataset-grid span { margin: 4px 0; }
+.cad .method { display: grid; grid-template-columns: 1.1fr 1.2fr 1fr; gap: 32px; margin: 25px 0; align-items: center; text-align: center; font-size: 14px; }
+.cad .method > div { display: grid; gap: 10px; }
+.cad .method > div > div { padding: 15px 20px; border: 1px solid #c8c8c8; }
+.cad .method > div > .fusion { border: 1.5px solid #707070; font-weight: 600; }
+.cad .toolbar, .cad .inspector { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 12px 0; border-bottom: 1px solid var(--rule); margin-bottom: 16px; }
+.cad .toolbar button, .cad select { font: inherit; font-size: 14px; padding: 9px 12px; background: white; color: #333; border: 1px solid #c8c8c8; cursor: pointer; border-radius: 2px; }
+.cad .toolbar button[aria-pressed=true], .cad .toolbar button:hover, .cad select:hover { color: var(--accent); border-color: var(--accent); }
+.cad .toolbar button[aria-pressed=true] { box-shadow: inset 0 -2px var(--accent); font-weight: 600; }
+.cad :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cad .viewer { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+.cad .viewport { border: 1px solid var(--rule); overflow: hidden; }
+.cad .viewport h3 { padding: 11px 14px; font-size: 14px; border-bottom: 1px solid var(--rule); margin: 0; }
+.cad .viewport svg { width: 100%; display: block; }
+.cad .primitive, .cad .hit { fill: none; stroke: #333; stroke-width: 1.05; vector-effect: non-scaling-stroke; pointer-events: none; }
+.cad .hit { stroke: transparent; stroke-width: 11; pointer-events: stroke; cursor: pointer; }
+.cad .node { stroke: white; stroke-width: 1.1; fill: #777; cursor: pointer; }
+.cad .edge { stroke: #b8b8b8; stroke-width: .95; pointer-events: none; }
+.cad .selected { stroke: var(--accent); stroke-width: 3; }
+.cad .node.selected { fill: var(--accent); }
+.cad .neighbor { stroke: #80aaa2; stroke-width: 1.8; }
+.cad .node.neighbor { fill: #80aaa2; }
+.cad .dim { opacity: .16; }
+.cad .inspector { margin-top: 14px; column-gap: 24px; font-size: 14px; }
+.cad .results-plot { max-width: 850px; margin: 12px auto 4px; }
+.cad table { border-collapse: collapse; width: 100%; font-size: 14px; margin-top: 20px; text-align: right; font-variant-numeric: tabular-nums; }
+.cad th, .cad td { padding: 11px 14px; border-bottom: 1px solid var(--rule); }
+.cad th { font-weight: 500; }
+.cad th:first-child { text-align: left; }
+.cad tbody tr:last-child > * { font-weight: 600; border-top: 1px solid #888; }
+.cad #further > figure, .cad .figurepair { max-width: 990px; margin: 28px auto 0; }
+.cad .figurepair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; align-items: end; }
+.cad #further figcaption { text-align: center; margin-top: 12px; }
+.cad #further > figure:last-child button { max-width: 590px; margin: auto; }
+.cad .source { font-size: 13px; }
+@media (max-width: 780px) {
+  .cad section { padding: 34px 0; }
+  .cad h1 { font-size: 42px; }
+  .cad .subtitle { font-size: 19px; }
+  .cad .dataset-grid, .cad .viewer, .cad .method, .cad .figurepair { grid-template-columns: 1fr; }
+  .cad .atlas-row { gap: 5px; }
+  .cad .atlas-row img { height: 105px; }
+  .cad .atlas-row figcaption { font-size: 11px; }
+  .cad table { font-size: 11px; table-layout: fixed; overflow-wrap: anywhere; }
+  .cad th, .cad td { padding: 8px 3px; }
+  .cad th:first-child { width: 25%; }
+  .cad .toolbar { gap: 7px; }
+  .cad .toolbar button, .cad select { font-size: 13px; padding: 7px 8px; }
+}
+@media (max-width: 600px) {
+  .cad thead th { vertical-align: bottom; }
+  .cad thead span { display: block; }
+  .cad #further > figure:last-child button { width: 82%; }
+}
+
+.cad {--accent:#426a64; background:#fff;} .cad figure {margin:0;} .cad .figurepair figure button {height:290px;} .cad .figurepair figure img {width:100%;height:100%;object-fit:contain;} .cad #further > figure:first-of-type { max-width: 850px; } .cad .figurepair {align-items:start;} @media(max-width:780px){.cad .figurepair figure button{height:auto;}.cad .figurepair figure img{height:auto;}.cad {padding-inline:0;}}

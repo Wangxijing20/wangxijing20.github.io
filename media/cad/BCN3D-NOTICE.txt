@@ -1,0 +1,17 @@
+BCN3D Sigmax R19 original engineering documentation — CERN Open Hardware Licence v1.2.
+
+Original documentation location:
+https://github.com/BCN3D/BCN3DSigmaxR19/tree/master/PDF
+Licence: https://wangxijing20.github.io/media/cad/CERN-OHL-1.2.txt
+
+Original drawings (unchanged PDFs):
+BCN3D-Reinforcement-original.pdf — 10035-A01_CNC Reinforcement Sigmax.PDF
+BCN3D-Main-structure-original.pdf — 14054-A05_Main structure.PDF
+BCN3D-Shaft-support-original.pdf — BCN3DSigma-M03C01.0P06Z Shaft Support.PDF
+
+Rendered documents: I-BCN-06.svg, I-BCN-07.svg, I-BCN-30.svg.
+Modification on 2026-12-14: Xijing Wang rendered the PDFs to vector SVG
+for web display. No engineering geometry or dimensions changed.
+Original title blocks and notices retained. Rendered documents are
+licensed under CERN OHL v1.2; see CERN-OHL-1.2.txt.
+Documentation location: https://wangxijing20.github.io/media/cad/BCN3D-NOTICE.txt
