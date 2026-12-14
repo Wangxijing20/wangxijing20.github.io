@@ -1,8 +1,119 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfolio publication status</title><style>
-body{margin:0;background:#fff;color:#252b2c;font:16px/1.6 Arial,Helvetica,sans-serif}
-main{max-width:760px;margin:12vh auto;padding:0 24px}h1{font-weight:500;line-height:1.15}
-p{color:#5b6463}hr{border:0;border-top:1px solid #d9e0de}
-</style></head><body><main><h1>Portfolio pending publication review</h1><hr>
-<p>The research portfolio will appear here after publication approval.</p></main></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <script defer src="/viewer.js"></script>
+  <meta name="theme-color" content="#ffffff">
+  <title>Research · Xijing Wang</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/site.css">
+</head>
+<body>
+  <dialog aria-label="Figure viewer"><div class="zoom-tools"><button aria-label="Zoom out">−</button><button aria-label="Zoom in">+</button><button>Close</button></div><div class="zoom-area" tabindex="0"></div></dialog>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="shell editorial">
+    <header>
+      <a class="brand" href="/">Xijing Wang</a>
+      <nav aria-label="Main navigation">
+        <a href="/" aria-current="page">Research</a><a href="/publications/">Publications</a><a href="/projects/">Projects</a><a href="/about/">About</a>
+      </nav>
+    </header>
+    <main id="content" tabindex="-1"><section class="hero" aria-labelledby="research-heading">
+    <div class="bio">
+      <p class="identity">Creative Technologist &amp; Researcher</p>
+      <h1 id="research-heading">Exploring intelligence in the physical world.</h1>
+      <p class="bio-copy">My research brings together spatial intelligence, embodied AI and world models, drawing on architecture, computational methods and physical prototyping.</p>
+    </div>
+    <div class="hero-art">
+      <a class="hero-project" href="/research/palxrobot/" aria-labelledby="palxrobot-link palxrobot-subtitle">
+        <p class="detail-copy">A modular tabletop multi-robot system combining physical design, overhead visual tracking and coordinated motion.</p>
+        <div class="caption"><span id="palxrobot-link">PalXRobot <span aria-hidden="true">→</span></span><span>Physical prototypes</span></div>
+        <p class="sub hero-subtitle" id="palxrobot-subtitle">Multi-Robot Systems: Hardware Design and Vision-Guided Control</p>
+      </a>
+    </div>
+  </section>
+  <section class="current-research" aria-labelledby="current-research-heading">
+    <div class="section-title"><h2 id="current-research-heading">Current Research</h2></div>
+    <div class="current-frame">
+    <a class="current-research-entry" href="/research/backforge-world/" aria-labelledby="current-project-title">
+      <figure>
+        <div class="media"><img draggable="false" src="/media/backforge-rollout.webp" alt="Intermediate state from a recorded round-table assembly simulation" width="720" height="369" loading="lazy" decoding="async">
+          <video controlslist="nodownload" draggable="false" class="current-motion" muted loop playsinline preload="none" poster="/media/backforge-rollout.webp" data-src="/media/bf-round.mp4" aria-hidden="true"></video>
+        </div>
+        <figcaption class="current-caption">Intermediate state from a recorded round-table assembly simulation</figcaption>
+      </figure>
+      <div>
+        <p class="field">Embodied AI / World Models</p>
+        <h3 id="current-project-title">BackForge-World</h3>
+        <p class="sub">Learning Generalizable and Self-Improving Robotic Assembly Skills</p>
+        <p class="current-summary">Exploring backward planning and physical interaction to enable generalizable robotic assembly over long horizons.</p>
+        <p class="field project-status">Ongoing Research</p>
+      </div>
+    </a>
+    <button class="motion-toggle" hidden>Pause</button><script defer src="/current-motion.js"></script>
+    </div>
+  </section>
+  <section class="research" aria-labelledby="selected-research">
+    <div class="section-title"><h2 id="selected-research">Selected research</h2></div>
+    <div class="research-columns"><div class="research-column"><article class="project project--3d2code">
+    <a href="/research/3d2code/" aria-labelledby="3d2code-heading">
+      <div class="media "><img draggable="false" src="/media/method.png" alt="3D2Code point clouds, Blender program generation and execution feedback" width="2504" height="1305" loading="lazy" decoding="async"></div>
+      <p class="field">Spatial Intelligence / 3D Representation</p>
+      <h3 id="3d2code-heading">3D2Code</h3>
+      <p class="sub">Executable 3D representations from point clouds</p>
+      <p class="desc">Learning to reconstruct 3D geometry through executable Blender Python programs, with supervised fine-tuning and geometry-based reinforcement learning.</p>
+
+    </a>
+  </article><article class="project project--palxrobot">
+    <a href="/research/palxrobot/" aria-labelledby="palxrobot-heading">
+
+      <p class="field">Robotics / Hardware</p>
+      <h3 id="palxrobot-heading">PalXRobot</h3>
+      <p class="sub">Multi-Robot Systems: Hardware Design and Vision-Guided Control</p>
+      <p class="desc">A modular tabletop multi-robot system combining physical design, overhead visual tracking and coordinated motion.</p>
+
+    </a>
+  </article></div><div class="research-column"><article class="project project--cad-alignment">
+    <a href="/research/cad-alignment/" aria-labelledby="cad-alignment-heading">
+
+      <p class="field">Spatial Intelligence / Multimodal Learning</p>
+      <h3 id="cad-alignment-heading">CAD-Alignment</h3>
+      <p class="sub">CAD drawings and language</p>
+      <p class="desc">Aligns geometric graphs and raster drawings with text.</p>
+
+    </a>
+  </article><article class="project project--hani-kit">
+    <a href="/research/hani-kit/" aria-labelledby="hani-kit-heading">
+
+      <p class="field">Augmented Reality / Tangible Interaction</p>
+      <h3 id="hani-kit-heading">HANI KIT</h3>
+      <p class="sub">A tangible interface to cultural heritage</p>
+      <p class="desc">Exploring traditional architecture through marker-based augmented reality, interactive models and physical objects.</p>
+
+    </a>
+  </article></div><div class="research-column"><article class="project project--gaze2guide">
+    <a href="/research/gaze2guide/" aria-labelledby="gaze2guide-heading">
+
+      <p class="field">Human–Computer Interaction</p>
+      <h3 id="gaze2guide-heading">Gaze2Guide</h3>
+      <p class="sub">Gaze and spatial intent in museums</p>
+      <p class="desc">Studies gaze and exhibit transitions to inform guidance.</p>
+
+    </a>
+  </article><article class="project project--ecowisdom">
+    <a href="/research/ecowisdom/" aria-labelledby="ecowisdom-heading">
+
+      <p class="field">Sensing / Physical Computing</p>
+      <h3 id="ecowisdom-heading">EcoWisdom</h3>
+      <p class="sub">A physical computing prototype for thermal systems</p>
+      <p class="desc">Exploring sensing, embedded hardware and tangible feedback through an interactive thermal-system prototype.</p>
+
+    </a>
+  </article></div></div>
+  </section></main>
+    <footer class="footer"><span>© 2026 Xijing Wang</span></footer>
+  </div>
+</body>
+</html>

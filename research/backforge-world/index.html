@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <script defer src="/viewer.js"></script>
+  <meta name="theme-color" content="#ffffff">
+  <title>BackForge-World · Xijing Wang</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/site.css">
+</head>
+<body>
+  <dialog aria-label="Figure viewer"><div class="zoom-tools"><button aria-label="Zoom out">−</button><button aria-label="Zoom in">+</button><button>Close</button></div><div class="zoom-area" tabindex="0"></div></dialog>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="shell editorial">
+    <header>
+      <a class="brand" href="/">Xijing Wang</a>
+      <nav aria-label="Main navigation">
+        <a href="/" aria-current="page">Research</a><a href="/publications/">Publications</a><a href="/projects/">Projects</a><a href="/about/">About</a>
+      </nav>
+    </header>
+    <main id="content" tabindex="-1"><article class="page detail bf" data-research-project="backforge-world">
+    <a class="back-link" href="/">← Back to Research</a>
+    <p class="field">Embodied AI / World Models · Ongoing Research</p>
+    <h1>BackForge-World</h1><p class="detail-subtitle">Learning Generalizable and Self-Improving Robotic Assembly Skills</p>
+    <figure class="bf-hero">
+      <video controlslist="nodownload" draggable="false" controls muted loop preload="none" playsinline poster="/media/backforge-rollout.webp" src="/media/bf-round.mp4" aria-label="Round-table recorded simulation"></video>
+      <figcaption>Round-table · Recorded simulation at 4× · Cyan marks predicted goals.</figcaption>
+    </figure>
+    <section><h2>Assembly Demonstrations</h2><div class="bf-films">
+    <figure><video controlslist="nodownload" draggable="false" controls muted loop preload="none" playsinline poster="/media/bf-one.webp" src="/media/bf-one.mp4" aria-label="One-leg recorded simulation"></video><figcaption>One-leg</figcaption></figure><figure><video controlslist="nodownload" draggable="false" controls muted loop preload="none" playsinline poster="/media/bf-lamp.webp" src="/media/bf-lamp.mp4" aria-label="Lamp recorded simulation"></video><figcaption>Lamp</figcaption></figure><figure><video controlslist="nodownload" draggable="false" controls muted loop preload="none" playsinline poster="/media/backforge-rollout.webp" src="/media/bf-round.mp4" aria-label="Round-table recorded simulation"></video><figcaption>Round-table</figcaption></figure>
+    </div><div class="bf-controls">
+    <div><button>Play all</button><button>Pause all</button><button>Replay</button></div>
+    <p>Recorded simulation · Low randomization · 4× playback.</p></div>
+    <p class="bf-note">Cyan indicates predicted goals. Each clip follows its own timeline.</p></section>
+    <section><h2>Research Overview</h2>
+      <figure><button class="zoom-figure" aria-label="Open Figure 1 at full resolution"><img draggable="false" src="/media/bf-fig1.png" alt="Figure 1. Research Overview"></button>
+      <figcaption>Fig. 1 · BackForge has been evaluated in state-space simulation. BackForge-World proposes visual planning and online refinement.</figcaption></figure>
+
+    </section><section><h2>Backward Skip-Planning</h2>
+      <figure><button class="zoom-figure" aria-label="Open Figure 2 at full resolution"><img draggable="false" src="/media/bf-fig2.png" alt="Figure 2. Backward Skip-Planning"></button>
+      <figcaption>Fig. 2 · Forward predictions can drift over long sequences. Backward skip-planning starts from the assembled goal and infers intermediate states that guide short-horizon actions.</figcaption></figure>
+
+    </section><section><h2>Preliminary Results</h2>
+      <figure><button class="zoom-figure" aria-label="Open Figure 5 at full resolution"><img draggable="false" src="/media/bf-fig5.png" alt="Figure 5. Preliminary Results"></button>
+      <figcaption>Fig. 5 · Complete assembly under low and medium randomization. Error bars show the original 95% Wilson intervals.</figcaption></figure>
+
+    </section><section><h2>Predicted Subgoals &amp; Assembly Trajectories</h2>
+      <figure><button class="zoom-figure" aria-label="Open Figure 6 at full resolution"><img draggable="false" src="/media/bf-fig6.png" alt="Figure 6. Predicted Subgoals &amp; Assembly Trajectories"></button>
+      <figcaption>Fig. 6 · Cyan marks predicted object states. Each row shows four stages in simulation time.</figcaption></figure>
+
+    </section>
+    <section><h2>Research Outlook</h2>
+      <p>RQ1 — Visual World Models</p><p>RQ2 — Online Self-improvement</p><p>RQ3 — Generalization to Physical Assembly</p>
+    </section>
+    <section ><h2>References</h2><ol class="research-links">
+      <li>Heo et al. <a href="https://roboticsproceedings.org/rss19/p041.html">FurnitureBench: Reproducible Real-World Benchmark for Long-Horizon Complex Manipulation</a>. RSS, 2023.</li>
+      <li>Ren et al. <a href="https://arxiv.org/abs/2409.00588">Diffusion Policy Policy Optimization</a>. ICLR, 2025.</li>
+    </ol></section>
+    <script defer src="/backforge.js"></script>
+  </article></main>
+    <footer class="footer"><span>© 2026 Xijing Wang</span></footer>
+  </div>
+</body>
+</html>
