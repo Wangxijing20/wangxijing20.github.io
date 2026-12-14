@@ -17,7 +17,7 @@
     <header>
       <a class="brand" href="/">Xijing Wang</a>
       <nav aria-label="Main navigation">
-        <a href="/" aria-current="page">Research</a><a href="/publications/">Publications</a><a href="/projects/">Projects</a><a href="/about/">About</a>
+        <a href="/" aria-current="page">Research</a><a href="/publications/">Publications</a><a href="/projects/">Projects</a><a href="/about/">About</a><a href="/cv/">CV</a>
       </nav>
     </header>
     <main id="content" tabindex="-1"><article class="page detail" data-research-project="palxrobot">
@@ -27,7 +27,22 @@
     <p class="detail-subtitle">PalXRobot</p>
     <p class="detail-copy">A modular tabletop multi-robot system combining physical design, overhead visual tracking and coordinated motion.</p>
 
+    <section class="evidence" aria-labelledby="evidence-heading">
+      <h2 id="evidence-heading">Hardware and motion</h2>
+      <p class="detail-copy">An overhead camera maps positions in the physical workspace, and the control interface sends motion commands to the robot modules. The motion still shows a scripted tabletop demonstration.</p>
+      <div class="evidence-grid">
+        <figure><img draggable="false" src="/media/robot.webp" alt="Three tabletop robot modules with their electronics exposed" width="997" height="748" loading="lazy" decoding="async"><figcaption>Physical prototypes</figcaption></figure><figure><img draggable="false" src="/media/exploded.webp" alt="A robot module separated into shell, circuit boards, wheels and chassis" width="682" height="749" loading="lazy" decoding="async"><figcaption>Exploded view of a robot module</figcaption></figure><figure><img draggable="false" src="/media/robot-motion.webp" alt="An overhead view of moving robot modules with a second camera view inset" width="720" height="405" loading="lazy" decoding="async"><figcaption>Scripted tabletop motion · 8.4 s</figcaption></figure>
+      </div>
 
+      <figure class="motion">
+    <video controlslist="nodownload" draggable="false" controls playsinline preload="none" width="1280" height="720"
+      poster="/media/robot-motion.webp" aria-label="Scripted tabletop motion with an inset camera view">
+      <source src="/media/palx-motion.mp4" type="video/mp4">
+      <track kind="captions" src="/media/palx-motion.vtt" srclang="en" label="English" default>
+    </video>
+    <figcaption>Scripted tabletop motion with an inset camera view.</figcaption>
+  </figure>
+    </section>
     <ul class="research-links"><li><a href="https://github.com/Wangxijing20/PalX_Robot">Project repository</a></li></ul>
   </article></main>
     <footer class="footer"><span>© 2026 Xijing Wang</span></footer>

@@ -17,7 +17,7 @@
     <header>
       <a class="brand" href="/">Xijing Wang</a>
       <nav aria-label="Main navigation">
-        <a href="/" aria-current="page">Research</a><a href="/publications/">Publications</a><a href="/projects/">Projects</a><a href="/about/">About</a>
+        <a href="/" aria-current="page">Research</a><a href="/publications/">Publications</a><a href="/projects/">Projects</a><a href="/about/">About</a><a href="/cv/">CV</a>
       </nav>
     </header>
     <main id="content" tabindex="-1"><article class="page detail" data-research-project="3d2code">
@@ -28,7 +28,10 @@
     <p class="detail-copy">Learning to reconstruct 3D geometry through executable Blender Python programs, with supervised fine-tuning and geometry-based reinforcement learning.</p>
 
     <div class="geometry">
+    <section><h2>Reconstruction Gallery</h2>
 
+    <div class="evidence-grid">
+    <figure><img draggable="false" src="/media/cup.webp" alt="Blender reconstruction of a handled cup" width="720" height="720" fetchpriority="high" decoding="async"><figcaption>Cup</figcaption></figure><figure><img draggable="false" src="/media/bottle.webp" alt="Blender reconstruction of a bottle" width="720" height="720" fetchpriority="high" decoding="async"><figcaption>Bottle</figcaption></figure><figure><img draggable="false" src="/media/lamp.webp" alt="Blender reconstruction of a floor lamp" width="720" height="720" fetchpriority="high" decoding="async"><figcaption>Floor Lamp</figcaption></figure></div></section>
     <section class="evidence"><h2>Learning from Execution</h2>
       <p class="detail-copy">Supervised fine-tuning (SFT) maps point clouds to Blender Python. Blender executes each candidate program. Chamfer distance between the sampled mesh and target cloud provides feedback for reinforcement learning (RL).</p>
       <figure><button class="zoom-figure" aria-label="Enlarge 3D2Code method"><img draggable="false" src="/media/method.png" alt="Point-cloud-conditioned program generation, executed geometry and reinforcement learning"></button><figcaption>3D2Code · Point-cloud-conditioned program generation with execution-grounded post-training.</figcaption></figure>
