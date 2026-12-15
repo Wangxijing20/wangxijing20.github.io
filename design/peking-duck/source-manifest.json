@@ -1,0 +1,146 @@
+{
+  "project": "From Power to Peking Duck",
+  "source_review_commit": "de83bd52d5ebba511b70c10233104158c26c9002",
+  "assets": [
+    {
+      "file": "assets/xref-0036.webp",
+      "source": "PekingDuck.pdf, extracted image xref-0036",
+      "sha256": "523a6e8f39e60bda4e426b88ec7afdeef10a151d4159f34df3121a3ef6264939"
+    },
+    {
+      "file": "assets/xref-0075.webp",
+      "source": "PekingDuck.pdf, extracted image xref-0075",
+      "sha256": "92c66a405dad2978a8bb753898639ded31310f12f415cb7577b097e3b928d0f9"
+    },
+    {
+      "file": "assets/xref-0043.webp",
+      "source": "PekingDuck.pdf, extracted image xref-0043",
+      "sha256": "7b7d8a38eb2a191d5480b8423f2113ba2ae0d67d27aafca796199130d37933e2"
+    },
+    {
+      "file": "assets/image18.webp",
+      "source": "Final defense PPTX, embedded image image18",
+      "sha256": "8dd6759cfbab35a64d83f02729aa14b22f8425658d724a70325f9acf75c4d191"
+    },
+    {
+      "file": "assets/xref-0051.webp",
+      "source": "PekingDuck.pdf, extracted image xref-0051",
+      "sha256": "ae3bbc3fee61ef0b7507a3d330d2b4ae73bc90126a622ec6f8c85698f6bef591"
+    },
+    {
+      "file": "assets/xref-0045.webp",
+      "source": "PekingDuck.pdf, extracted image xref-0045",
+      "sha256": "af0aa42d3174d381c964f2680b37b890468adeddd1cdf96acac9cfe1c022155a"
+    },
+    {
+      "file": "assets/xref-0048.webp",
+      "source": "PekingDuck.pdf, extracted image xref-0048",
+      "sha256": "38e3d515695a1ae7cd039ec31a32d8cb6df76aff9b3c863bcfae7eb3a9bf9879"
+    },
+    {
+      "file": "assets/xref-0046.webp",
+      "source": "PekingDuck.pdf, extracted image xref-0046",
+      "sha256": "517c63904eedfa7f1ecb449744b7a21172adccb04126b84c83d42f3f8eecbb78"
+    },
+    {
+      "file": "assets/xref-0052.webp",
+      "source": "PekingDuck.pdf, extracted image xref-0052",
+      "sha256": "607921bbb1fb4dede7d7410a22bbff175e1410075f9894fa2f8aa2ac9397415d"
+    },
+    {
+      "file": "assets/xref-0070.webp",
+      "source": "PekingDuck.pdf, extracted image xref-0070",
+      "sha256": "19cbcf6fb97f84951f5103da5e21aaf4f7ed454480d6b21ab6291b4be9e17209"
+    },
+    {
+      "file": "assets/xref-0063.webp",
+      "source": "PekingDuck.pdf, extracted image xref-0063",
+      "sha256": "dcbde5be88217836887c547cb71ea4c2ac6525234489bcd3faa9ffd428adafe7"
+    },
+    {
+      "file": "assets/xref-0072.webp",
+      "source": "PekingDuck.pdf, extracted image xref-0072",
+      "sha256": "7503c4399671539767a43c16b5060181e0e75c9ee9795acbdb983812787499c9"
+    },
+    {
+      "file": "assets/xref-0057.webp",
+      "source": "PekingDuck.pdf, extracted image xref-0057",
+      "sha256": "e9c05a99bd07dcffc4c33bceb307fbf7885d52aca84709b447ac7157c3bf1f9c"
+    },
+    {
+      "file": "assets/xref-0061.webp",
+      "source": "PekingDuck.pdf, extracted image xref-0061",
+      "sha256": "2ae091735331e43bedfb439ffdbccf7f1f0aa82cfda00021b37398ac5f181ff7"
+    },
+    {
+      "file": "assets/xref-0059.webp",
+      "source": "PekingDuck.pdf, extracted image xref-0059",
+      "sha256": "0c611cf26314cf20df874b8dbd5cd8690b4ec8b124c84c40cc3e899376426c88"
+    },
+    {
+      "file": "assets/image28.webp",
+      "source": "Final defense PPTX, embedded image image28",
+      "sha256": "730d640dc5c58d682a496b7420a7e5811245515a76a10dc5f16860d72b8a383f"
+    },
+    {
+      "file": "assets/xref-0076.webp",
+      "source": "PekingDuck.pdf, extracted image xref-0076",
+      "sha256": "6c6ba3e10b1dbba4ffbf8fa1dde76f3d9b9e98fed3c6f7dcecdc946f5ca52de7"
+    },
+    {
+      "file": "assets/floor1.webp",
+      "source": "PekingDuck.pdf, individual panel from xref-0076",
+      "sha256": "addc8a5c5d2a904ed5df855566651e7eb54fa8eb0d962a22e9e4c0452e68a61d"
+    },
+    {
+      "file": "assets/floor2.webp",
+      "source": "PekingDuck.pdf, individual panel from xref-0076",
+      "sha256": "91c572032d477fce85568f594baf34f56018adda84e8240edae7cf54442aea32"
+    },
+    {
+      "file": "assets/floor3.webp",
+      "source": "PekingDuck.pdf, individual panel from xref-0076",
+      "sha256": "b654f7e758571eb77c55509290f6d88d89d1ed6e5ead0ba2cd433013f2ec8d1c"
+    },
+    {
+      "file": "assets/floor4.webp",
+      "source": "PekingDuck.pdf, individual panel from xref-0076",
+      "sha256": "03e07de4f34931abed4082a460fb24cf9d6367bf7029844f127e543a574f06f7"
+    },
+    {
+      "file": "assets/xref-0082.webp",
+      "source": "PekingDuck.pdf, extracted image xref-0082",
+      "sha256": "0edf6084820ba22568ee9b8739ed2f66608935e2cb2d087f2652419d19af3044"
+    },
+    {
+      "file": "assets/image30.webp",
+      "source": "Final defense PPTX, embedded image image30",
+      "sha256": "3cbdc146d445400b0aef0182fde9cc2ef058b6d4c3b9af30b84c345caa2ce604"
+    },
+    {
+      "file": "assets/image31.webp",
+      "source": "Final defense PPTX, embedded image image31",
+      "sha256": "83ef9bc84908b55b5bc0d967fa123c71e419ed157946bdbc2be5568ce1b77bb4"
+    },
+    {
+      "file": "assets/image40.webp",
+      "source": "Final defense PPTX, embedded image image40",
+      "sha256": "8776360816d1d0ffdc46c0d94f56829385b89ee572f09d398d6fb4a486e73aa5"
+    },
+    {
+      "file": "assets/image42.webp",
+      "source": "Final defense PPTX, embedded image image42",
+      "sha256": "a2d5eba53d0767b7f3ead0529650dc022f1765557af5223183211079b1847ced"
+    },
+    {
+      "file": "assets/image43.webp",
+      "source": "Final defense PPTX, embedded image image43",
+      "sha256": "e828249a8e4b9d1db29257859f58b12e56ffc37f357828249689781f4ff194c2"
+    },
+    {
+      "file": "assets/image44.webp",
+      "source": "Final defense PPTX, embedded image image44",
+      "sha256": "ed34ebae6431dbfb67db577fd1826740ad10ad2ac17edc84e2b686f93d69a7d0"
+    }
+  ]
+}
