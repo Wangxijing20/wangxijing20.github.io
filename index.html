@@ -9,6 +9,7 @@
   <title>Research · Xijing Wang</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="/site.css?v=cad-white-20261214">
+  <style>.hero-art .robot-image{position:relative}.palx-cover-motion{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left center;pointer-events:none}.palx-motion-toggle{position:absolute;top:12px;left:12px;background:#fff;color:var(--accent);border:0;border-radius:4px;padding:8px 12px;font:14px Arial;cursor:pointer}.palx-cover-motion[hidden],.palx-motion-toggle[hidden]{display:none}</style>
 </head>
 <body>
   <dialog aria-label="Figure viewer"><div class="zoom-tools"><button aria-label="Zoom out">−</button><button aria-label="Zoom in">+</button><button>Close</button></div><div class="zoom-area" tabindex="0"></div></dialog>
@@ -26,12 +27,13 @@
       <h1 id="research-heading">Exploring intelligence in the physical world.</h1>
       <p class="bio-copy">My research brings together spatial intelligence, embodied AI and world models, drawing on architecture, computational methods and physical prototyping.</p>
     </div>
-    <div class="hero-art">
-      <a class="hero-project" href="/research/palxrobot/" aria-labelledby="palxrobot-link palxrobot-subtitle">
-        <div class="media robot-image"><img draggable="false" src="/research/palxrobot/assets/cover.jpg" alt="Four tabletop robots in overhead and oblique views" width="1280" height="720" style="object-position: left center;" fetchpriority="high" decoding="async"></div>
+    <div class="hero-art" style="position:relative">
+      <a class="hero-project" href="/research/palxrobot/?v=3.2.2" aria-labelledby="palxrobot-link palxrobot-subtitle">
+        <div class="media robot-image"><img draggable="false" src="/research/palxrobot/assets/cover.jpg" alt="Four tabletop robots in overhead and oblique views" width="1280" height="720" style="object-position: left center;" fetchpriority="high" decoding="async"><video class="palx-cover-motion" muted loop playsinline preload="none" poster="/research/palxrobot/assets/cover.jpg" data-src="/research/palxrobot/assets/v006.mp4" aria-hidden="true"></video></div>
         <div class="caption"><span id="palxrobot-link">PalXRobot <span aria-hidden="true">→</span></span><span>Physical prototypes</span></div>
         <p class="sub hero-subtitle" id="palxrobot-subtitle">Multi-Robot Systems: Hardware Design and Vision-Guided Control</p>
       </a>
+      <button class="palx-motion-toggle" type="button" hidden>Pause</button>
     </div>
   </section>
   <section class="current-research" aria-labelledby="current-research-heading">
@@ -52,7 +54,7 @@
         <p class="field project-status">Ongoing Research</p>
       </div>
     </a>
-    <button class="motion-toggle" hidden>Pause</button><script defer src="/current-motion.js"></script>
+    <button class="motion-toggle" hidden>Pause</button><script defer src="/current-motion.js?v=palx32"></script>
     </div>
   </section>
   <section class="research" aria-labelledby="selected-research">
@@ -67,7 +69,7 @@
 
     </a>
   </article><article class="project project--palxrobot">
-    <a href="/research/palxrobot/" aria-labelledby="palxrobot-heading">
+    <a href="/research/palxrobot/?v=3.2.2" aria-labelledby="palxrobot-heading">
       <div class="media "><img draggable="false" src="/research/palxrobot/assets/cover.jpg" alt="Four tabletop robots in overhead and oblique views" width="1280" height="720" style="object-position: left center;" loading="lazy" decoding="async"></div>
       <p class="field">Robotics / Hardware</p>
       <h3 id="palxrobot-heading">PalXRobot</h3>
