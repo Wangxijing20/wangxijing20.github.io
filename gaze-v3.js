@@ -62,3 +62,64 @@ document.querySelectorAll('[data-zoom]').forEach(b=>b.addEventListener('click',(
 rank('mrr');effects('venue');revisions();robot('hit');forest('fixed-forest','fixed-detail',[['Intact − random',.01869,.00396,.03306,'Gaze-selected locations versus matched-random inputs.',C.random,'circle'],['Intact − reassigned',-.00480,-.02246,.01145,'Within-case gaze-coordinate reassignment.',C.global,'square'],['Reassigned − random',.02349,.00995,.04044,'Reassigned gaze versus matched-random inputs.',C.gaze,'diamond']]);
 toggle('rank-switch',rank);toggle('forest-switch',effects);toggle('robot-switch',robot);
 document.querySelectorAll('[data-panel]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-panel]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const target=$('diagnostic-img');target.src=b.dataset.src;target.alt=b.dataset.alt;$('diagnostic-note').textContent=b.dataset.note;}));
+
+// Muted, viewport-aware autoplay for the five Gaze2Guide demonstrations.
+(() => {
+  const videos = [...document.querySelectorAll('.gaze-v3 video[data-gaze-autoplay]')];
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const pausedByUser = new WeakSet();
+  const visible = new WeakSet();
+  const automaticPauses = new WeakSet();
+  const pause = video => {
+    if (!video.paused) {
+      automaticPauses.add(video);
+      video.pause();
+    }
+  };
+  const play = video => {
+    if (motion.matches || document.hidden || pausedByUser.has(video)) return;
+    video.muted = true;
+    video.play().catch(() => {});
+  };
+  for (const video of videos) {
+    video.muted = true;
+    video.defaultMuted = true;
+    // IntersectionObserver controls playback; preserve manual play/pause.
+    video.removeAttribute('autoplay');
+    video.addEventListener('pause', () => {
+      if (automaticPauses.has(video)) { automaticPauses.delete(video); return; }
+      if (visible.has(video) && !document.hidden && !motion.matches) pausedByUser.add(video);
+    });
+    video.addEventListener('play', () => { pausedByUser.delete(video); });
+    if (motion.matches) pause(video);
+  }
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        const video = entry.target;
+        if (entry.isIntersecting && entry.intersectionRatio >= 0.2) {
+          visible.add(video);
+          play(video);
+        } else {
+          visible.delete(video);
+          pause(video);
+        }
+      }
+    }, { threshold: [0, 0.2] });
+    videos.forEach(video => observer.observe(video));
+  } else {
+    videos.forEach(video => { visible.add(video); play(video); });
+  }
+  document.addEventListener('visibilitychange', () => {
+    for (const video of videos) {
+      if (document.hidden) pause(video);
+      else if (visible.has(video)) play(video);
+    }
+  });
+  motion.addEventListener('change', () => {
+    for (const video of videos) {
+      if (motion.matches) pause(video);
+      else if (visible.has(video)) play(video);
+    }
+  });
+})();
