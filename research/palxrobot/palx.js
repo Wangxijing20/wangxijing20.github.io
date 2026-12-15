@@ -83,7 +83,7 @@ function renderBook(){const next=page+1;const left=$("#book-left"),right=$("#boo
 $$("[data-page]").forEach(b=>b.onclick=()=>{page=+b.dataset.page;renderBook()});$("#prev-page").onclick=()=>{page=Math.max(1,page-(single.matches?1:2));renderBook()};$("#next-page").onclick=()=>{page=Math.min(11,page+(single.matches?1:2));renderBook()};if(single.addEventListener)single.addEventListener("change",renderBook);else single.addListener(renderBook);$("#book-spread").addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();$("#next-page").click()}else if(e.key==="ArrowLeft"){e.preventDefault();$("#prev-page").click()}});renderBook();
 
 const gd=$("#video-dialog"), gp=$("#video-player");
-const debugClips=$("video[data-debug-auto]"), debugVisible=new Map();
+const debugClips=$$("video[data-debug-auto]"), debugVisible=new Map();
 function syncDebug(){
  debugClips.forEach(v=>{
   const allowed=debugVisible.get(v)&&!v.closest("[hidden]")&&!gd.open&&!document.hidden&&!motion.matches;
