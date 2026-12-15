@@ -1,44 +1,267 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common Ground · Xijing Wang</title><meta name="theme-color" content="#ffffff"><meta name="description" content="Four simulated stakeholders respond to an urban design proposal for Wudaokou, Beijing. An interactive reading of Xijing Wang and Tao Yang’s urban design course paper."><link rel="icon" href="data:,">
+<!--Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
 
-  <script defer src="/viewer.js"></script>
-  <meta name="theme-color" content="#ffffff">
-  <title>Common Ground · Xijing Wang</title>
-  <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="/site.css">
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+-->
+<style>
+@font-face{font-family:Inter;src:url(/media/common-ground/inter-regular.woff)}@font-face{font-family:Inter;src:url(/media/common-ground/inter-bold.woff);font-weight:700}
+:root{--ink:#182024;--sub:#535f64;--accent:#426a64;--link:#006e78;--sea:#00adbc;--rule:#d8dfdf;--soft:#f4f7f7;--p:#008eb5;--r:#8355ce;--g:#d66b13;--i:#647487}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:22px}body{margin:0;background:white;color:var(--ink);font:16px/1.6 Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button,input{font:inherit;color:inherit}button{background:none;border:none;cursor:pointer;padding:0;text-align:inherit}a:hover,.textbtn:hover{color:var(--link)}:focus-visible{outline:3px solid #04afbd;outline-offset:4px}button:disabled{opacity:.32;cursor:default}button,a,input{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+[hidden]{display:none!important}p,h1,h2,h3,h4,blockquote,figure{margin:0}h1,h2,h3{font-weight:400;line-height:1.1;letter-spacing:-.045em}h2{font-size:clamp(34px,3.45vw,49px)}h3{font-size:26px;letter-spacing:-.035em}img{width:100%;display:block;height:auto}svg{display:block}svg.ico{width:19px;height:19px;flex-shrink:0;stroke-width:1.7;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round}button:hover svg.ico{stroke-width:2}
+.wrap{max-width:1320px;margin:auto;padding:0 40px}.between,header,nav,.row,.line,.tools,.steps,.tag,.textbtn{display:flex;align-items:center}.between,header,.line{justify-content:space-between;gap:14px}header{height:90px;border-bottom:1px solid var(--rule);font-family:Arial,Helvetica,sans-serif}.brand{font-size:24px;letter-spacing:-.045em;font-weight:600;white-space:nowrap}nav{gap:30px}nav a{font-size:14px;padding:10px 0;position:relative}nav a[aria-current]{color:var(--accent)}nav a[aria-current]:after{content:"";position:absolute;inset:auto 0 4px;height:1px;background:currentColor}
+.skip{position:absolute;top:-200px}.skip:focus{top:5px;left:5px;background:white;padding:10px}.back-link{font:15px/1.55 Arial,sans-serif;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.top{margin:32px 0 23px}.meta,figcaption,small,.muted,.fine{font-size:13px;color:var(--sub);line-height:1.55}.meta,.tools,.steps,.row,.textbtn{gap:10px}.meta{display:flex;align-items:center;letter-spacing:.01em}.meta i{width:3px;height:3px;background:#879795;border-radius:50%}.mast{display:grid;grid-template-columns:1.6fr 1fr;align-items:center;gap:2vw;margin-bottom:31px}h1{font-size:clamp(56px,6.32vw,88px);letter-spacing:-.076em;line-height:1.04;margin-left:-.055em}.subtitle{font-size:clamp(19px,1.9vw,27px);letter-spacing:-.035em;line-height:1.28;max-width:460px}
+.cover{position:relative;border-radius:8px;overflow:hidden;isolation:isolate}.cover>img{transform:scale(1.009)}.cover:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#07161591,transparent 19%);z-index:1}
+#pins{position:absolute;inset:0;z-index:2}.pin{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);display:flex;align-items:center;gap:9px;padding:8px 13px 8px 8px;border-radius:40px;background:rgba(255,255,255,.96);box-shadow:0 2px 14px #152c3933;line-height:1.1;font-size:14px;letter-spacing:-.02em;font-weight:700;transition:background .2s,color .2s;white-space:nowrap}.pin:hover,.pin:focus-visible{background:var(--tone);color:white}.pin:before{position:absolute;content:'';left:50%;height:var(--h);top:100%;border-left:1px solid white}.pin:after{position:absolute;content:'';left:50%;top:calc(100% + var(--h));width:10px;height:10px;border-radius:100%;background:var(--tone);border:2px solid white;box-shadow:0 0 0 6px #ffffff42;transform:translate(-50%,-50%)}.bubble{width:27px;height:27px;display:grid;place-items:center;border-radius:50%;background:var(--tone);color:white}.bubble .ico{width:16px;height:16px}.pin .jump{width:14px;height:14px;color:#6f7d80}.pin:hover .jump{color:white}
+.coverfoot{position:absolute;bottom:22px;right:24px;left:26px;z-index:3;color:white;font-size:14px;line-height:1.4}.coverfoot .row{gap:7px}.coverfoot .row svg{width:16px}.glass,.round{height:40px;min-width:40px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--rule);background:white;border-radius:50%}.glass{background:#121e2385;backdrop-filter:blur(10px);border-color:#ffffff61}.glass:hover{background:#10191d}.round:hover:not(:disabled){background:var(--soft);border-color:#96afad}.glass.toggle{padding:0 15px;border-radius:24px;gap:9px;font-size:13px}
+.intro,.heading,.pair{display:grid;grid-template-columns:1fr 1.14fr;column-gap:6%;row-gap:20px}.intro{margin:52px 0 64px}.eyebrow{font-size:12px;letter-spacing:.095em;text-transform:uppercase;color:var(--link);font-weight:700;margin-bottom:15px}.intro h2{font-size:clamp(26px,2.6vw,38px);line-height:1.21}.intro p,.heading p,.copy{color:var(--sub);max-width:66ch}.authors{margin-top:20px;font-size:14px}.authors span{color:var(--sub)}.links{display:flex;gap:22px 32px;flex-wrap:wrap;border-block:1px solid var(--rule);padding:19px 0}.links a,.textbtn{font-size:14px;display:inline-flex;align-items:center;gap:7px;color:var(--link)}.links a:hover,.textbtn:hover{text-decoration:underline;text-underline-offset:4px}.links .ico,.textbtn svg.ico{width:16px;height:16px}
+section{padding:78px 0;border-bottom:1px solid var(--rule)}.heading{align-items:end;margin-bottom:38px}.heading .eyebrow{margin:0 0 13px}.heading h2{max-width:20ch}.heading p{padding-bottom:2px}
+.labgrid{display:grid;grid-template-columns:1.13fr 1fr;align-items:stretch;border-block:1px solid var(--rule)}.wheel{position:relative;display:flex;justify-content:center;align-items:center;padding:20px 0}.wheel svg{width:100%;max-width:570px;overflow:visible}.wheel .node,.wheel .role,.thread{cursor:pointer;outline:none}.node text,.role text{pointer-events:none}.node:hover .halo,.node:focus-visible .halo,.role:focus-visible .rline,.role:hover .rline{opacity:.32}.thread:focus-visible .wire,.thread:hover .wire{stroke-width:6;opacity:1}.wire{transition:opacity .2s}.score{padding:36px 0 32px 7%;display:flex;flex-direction:column;border-left:1px solid var(--rule);min-width:0}.who{font-size:19px;letter-spacing:-.025em;font-weight:700}.who .bubble{width:33px;height:33px}.lang{font-size:13px;border:1px solid var(--rule);border-radius:22px;padding:6px 14px;color:var(--sub)}.lang:hover{border-color:var(--accent)}
+blockquote{font-size:clamp(20px,1.8vw,26px);line-height:1.44;letter-spacing:-.035em;margin:18px 0 16px;text-wrap:pretty}blockquote:lang(zh){font-size:20px;letter-spacing:0;line-height:1.75}.quotearea{flex:1}.steps{gap:8px}.strip{display:flex;flex:1;gap:5px}.strip button{height:36px;flex:1;display:flex;align-items:center;justify-content:center}.strip button:before{content:'';width:100%;height:5px;border-radius:5px;background:var(--tone);opacity:.34}.strip button[aria-pressed=true]:before,.strip button:hover:before{opacity:1;height:10px}.play{background:var(--ink);color:white;border-color:var(--ink)}.play:hover:not(:disabled){background:var(--link)}.how{margin-top:9px}.topicrow{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}.topicrow button,.mini{border:1px solid var(--rule);border-radius:30px;padding:8px 16px;font-size:14px;display:inline-flex;align-items:center;gap:8px}.topicrow button[aria-pressed=true]{background:#1d292d;color:white;border-color:#1d292d}.topicrow button:hover,.mini:hover{border-color:#768b8d}.dot{width:9px;height:9px;display:inline-block;border-radius:50%;background:var(--tone);flex-shrink:0}.readout{padding:18px 0;border-top:1px solid var(--rule);margin-top:23px;font-size:14px;line-height:1.5}.readout strong{display:block;margin-bottom:4px}.issue-note{display:grid;grid-template-columns:1.13fr 1fr;gap:0;padding:15px 0 0;font-size:13px}.issue-note div{padding:0 15px 0 0}.issue-note .textbtn{justify-self:end}
+.mapgrid{display:grid;grid-template-columns:1.03fr 1fr;gap:6%;align-items:center}.swipe{position:relative;overflow:hidden;border-radius:6px;border:1px solid var(--rule);--split:48%}.swipe .after{position:absolute;inset:0;clip-path:inset(0 0 0 var(--split))}.splitter{pointer-events:none;position:absolute;left:var(--split);top:0;bottom:0;width:2px;background:#183139}.splitter span{width:42px;height:42px;background:#183139;position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;color:white}.swipe input{cursor:ew-resize;position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;touch-action:pan-y}.swipe:focus-within{outline:3px solid var(--sea)}.mapnames{position:absolute;left:14px;right:14px;top:14px;display:flex;justify-content:space-between;pointer-events:none}.mapnames span{font-size:12px;color:white;background:#26343a;padding:6px 10px;border-radius:4px}.mapnames span+span{background:#047a7d}
+figcaption{margin-top:12px}.fabric{margin:5px 0 25px;border-radius:5px;overflow:hidden}.fabric img{margin:0}.maptext h3{margin:7px 0 12px}.maptext p,.research p,.plates p{font-size:15px;color:var(--sub)}.maptext .rule{padding:24px 0 0;margin:22px 0 0;border-top:1px solid var(--rule)}.art{margin-top:34px;display:block;width:100%;cursor:zoom-in}.maptext .textbtn{margin-top:12px}.sheet{margin-top:28px}.sheet img{border-radius:4px}.sheet summary,details summary{font-size:15px;border-top:1px solid var(--rule);cursor:pointer;padding:18px 0;display:flex;align-items:center;justify-content:space-between;gap:20px}.sheet summary:after,details summary:after{content:'+';font-size:24px;line-height:1}details[open] summary:after{content:'−'}summary::-webkit-details-marker{display:none}
+.plates{display:flex;align-items:start;gap:16px}.plate{flex:1;min-width:0;transition:flex .38s}.plate[aria-current=true]{flex:2.3}.plate>button{display:block;width:100%;position:relative}.plate>button img{border-radius:6px}.plabel{display:flex;align-items:center;justify-content:space-between;gap:5px;padding-top:12px;line-height:1.28;letter-spacing:-.025em;font-size:17px}.plabel .ico{width:16px;color:var(--link)}.plate:not([aria-current]) button:hover .plabel{color:var(--link)}.plate[aria-current=true] .plabel{font-weight:700}.plate .fine{display:block;font-size:13px;margin-top:4px}.platecopy{border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(3,1fr);gap:4%;margin-top:24px;padding-top:24px}.platecopy h4,.research h4{font-size:15px;margin-bottom:7px}.platecopy p{font-size:15px;color:var(--sub)}.platecopy div:last-child h4{color:var(--link)}.site-hint{margin-bottom:12px}.plate-image{overflow:hidden;border-radius:6px;display:block}.plate img{transform:scale(1.011)}
+.framework{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5%;margin-bottom:38px}.stage{position:relative}.stage>svg{width:100%;max-height:175px;margin:0 auto 22px;background:#f4f8f8;border-radius:6px}.stage:not(:last-child):after{content:'→';position:absolute;left:101%;top:60px;width:14%;font-size:24px;color:#547577;text-align:center}.stage h3{font-size:22px;margin-bottom:10px}.stage p{font-size:15px;color:var(--sub)}.research details[open]{padding-bottom:30px}.research details{border-bottom:0}.research summary{font-size:18px;letter-spacing:-.022em}.research details:first-of-type summary{border-top:1px solid var(--rule)}.lenses{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:20px 0 12px}.probe{position:relative;overflow:hidden;cursor:crosshair;touch-action:pan-y;border-radius:5px}.probe img{pointer-events:none}.zoomlens{position:absolute;left:50%;top:50%;width:37%;aspect-ratio:1;border-radius:50%;pointer-events:none;border:2px solid white;box-shadow:0 0 0 1px #18202475,0 3px 14px #14242638;background-repeat:no-repeat;transform:translate(-50%,-50%)}.probe:not(.on) .zoomlens{display:none}.lenses figcaption{font-size:14px;color:var(--ink)}.lenses figcaption span{display:block;color:var(--sub);font-size:13px}.present{margin:15px 0 0;display:flex;align-items:center;gap:20px;justify-content:space-between}.snips{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start;max-width:900px;margin:16px auto 0}.snips button{cursor:zoom-in}.closing{display:grid;grid-template-columns:1fr 1.14fr;column-gap:6%;row-gap:20px}.closing p{font-size:19px;line-height:1.55;letter-spacing:-.02em}.closing p+p{margin-top:14px}.credit{margin:36px 0 0;padding-top:24px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:12px;align-items:start}.credit p{font-size:14px;color:var(--sub)}footer{padding:25px 0 50px}
+dialog{width:min(94vw,1500px);max-width:none;border:0;max-height:95dvh;padding:0;border-radius:9px;color:var(--ink);background:white}dialog::backdrop{background:rgba(13,23,28,.78)}body:has(dialog[open]){overflow:hidden}html{scrollbar-gutter:stable}.wheel .node:focus-visible .halo,.wheel .node:hover .halo{opacity:.28}.wheel .role:hover text{text-decoration:underline}.wire{pointer-events:none}.wheel .thread path:last-child{pointer-events:stroke}.dialogbar{position:sticky;top:0;padding:12px 18px;background:white;z-index:4;border-bottom:1px solid var(--rule);font-size:14px}.viewer{max-height:calc(95dvh - 78px);overflow:auto;overscroll-behavior:contain}.viewer>img{width:auto;max-width:100%;max-height:calc(95dvh - 80px);margin:auto}.viewer.big>img{width:var(--big);max-height:none;max-width:none;cursor:zoom-out}.viewer:not(.big)>img{cursor:zoom-in}.transcript{padding:20px clamp(18px,6vw,78px) 45px;max-width:1100px;margin:auto}.transcript article{padding:20px 0;border-bottom:1px solid var(--rule)}.transcript p{margin-top:10px}.transcript p:lang(zh){font-size:15px;color:var(--sub)}.transcript .snips{margin-top:25px}.transcript .snips img{border:1px solid var(--rule)}
+@media(max-width:1000px){.wrap{padding:0 28px}.mast{grid-template-columns:1.45fr 1fr}.pin{font-size:12px;padding:6px 10px 6px 6px;gap:6px}.pin:before{height:calc(var(--h)*.68)}.pin:after{top:calc(100% + var(--h)*.68)}.score{padding:24px 0 24px 5%}.labgrid,.issue-note{grid-template-columns:1fr 1fr}.stage:not(:last-child):after{top:45px}.links{gap:12px 20px}.intro,.heading,.pair,.mapgrid{column-gap:4%}.labgrid .who{font-size:16px}.plate{flex:1}.plate[aria-current=true]{flex:1.7}}
+@media(max-width:800px){header{height:auto;flex-wrap:wrap;gap:8px 18px;padding:20px 0}nav{gap:16px}nav a{font-size:13px}.mast,.intro,.heading,.labgrid,.mapgrid,.closing{grid-template-columns:1fr}.mast{gap:14px}.subtitle{max-width:530px;font-size:21px}.mast h1{font-size:clamp(42px,9vw,70px)}.intro h2{max-width:640px}.intro{margin:35px 0}.labgrid{border-bottom:none}.score{padding:22px 0;border-left:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}.wheel svg{max-width:470px}.heading{margin-bottom:25px;gap:13px}.heading h2{max-width:none}.mapgrid{gap:28px}.mapgrid figure{max-width:560px;margin:auto}.maptext{max-width:600px}.issue-note{grid-template-columns:1fr;gap:12px}.issue-note .textbtn{justify-self:start}.readout{margin-top:14px}.platecopy{gap:20px;grid-template-columns:1fr}.plate[aria-current=true]{flex:1}.plate .plabel{font-size:14px}.plate .fine{font-size:12px}section{padding:52px 0}.framework{gap:24px;grid-template-columns:1fr}.stage{display:grid;grid-template-columns:32% 1fr;gap:20px;align-items:center}.stage>svg{margin:0}.stage:not(:last-child):after{display:none}.stage h3{font-size:19px}.coverfoot{left:15px;right:15px;bottom:14px}.coverfoot .row{font-size:12px}.top{margin:24px 0 19px}.meta{font-size:12px}.credit{flex-direction:column}}
+@media(max-width:600px){.wrap{padding:0 18px}header{gap:11px}.brand{font-size:23px}nav{width:100%;justify-content:space-between;gap:4px}nav a{font-size:clamp(10px,3vw,13px);padding:6px 0}.back-link{font-size:13px}.top{margin:21px 0 18px}.top .meta{gap:6px;font-size:11px}.mast{margin-bottom:20px;gap:9px}.mast h1{font-size:clamp(36px,10.9vw,61px)}.subtitle{font-size:clamp(16px,4.6vw,21px);max-width:370px}.pin .jump,.coverfoot .row,.toggle span{display:none}.pin{font-size:clamp(10px,2.6vw,12px);gap:4px;min-height:28px;padding:4px 7px 4px 4px}.pin:before{height:12px}.pin:after{width:6px;height:6px;top:calc(100% + 12px);border-width:1.5px;box-shadow:0 0 0 3px #fff6}.pin .bubble{width:18px;height:18px}.pin .bubble svg.ico{width:12px;height:12px}.pin{left:var(--mx);top:var(--my)}.glass,.glass.toggle{min-width:32px;width:32px;height:32px;padding:0}.glass .ico{width:16px}.coverfoot{bottom:7px;right:7px;left:auto;gap:4px}.coverfoot .tools{gap:5px}.cover{border-radius:5px}.cover:after{display:none}.eyebrow{font-size:11px;margin-bottom:10px}body{font-size:15px}.intro{margin-top:30px;gap:14px}.authors{font-size:13px;margin-top:14px}.links{display:grid;grid-template-columns:1fr 1fr;gap:12px}.links a{font-size:13px}.topicrow{gap:6px}.topicrow button{padding:7px 10px;font-size:12px}.topicrow .dot{width:7px;height:7px}.wheel{padding:8px 0}.score{padding:18px 0}.quotearea{min-height:0}blockquote{font-size:19px;margin:14px 0}blockquote:lang(zh){font-size:17px}.strip{gap:4px}.steps{gap:7px}.how,.fine,figcaption{font-size:12px}.issue-note{font-size:12px}.plate{width:calc(33.333% - 6px);flex:none}.plates{flex-wrap:wrap;gap:9px}.plate[aria-current=true]{width:100%;flex:none;order:-1}.plate:not([aria-current]){width:calc(50% - 5px)}.plabel{font-size:15px;padding-top:9px}.plate[aria-current=true] .plabel{font-size:17px}.plate[aria-current=true]{margin-bottom:6px}.stage{grid-template-columns:1fr;gap:13px}.stage>svg{max-height:140px}.stage p{font-size:14px}.lenses{grid-template-columns:1fr 1fr;gap:12px}.lenses figure:last-child{grid-column:span 2}.lenses figcaption span{font-size:12px}.lenses figcaption{font-size:13px}.zoomlens{width:44%}.lenses figure:last-child .zoomlens{width:32%}.snips{grid-template-columns:1fr}.research summary{font-size:16px}.closing p{font-size:17px}.dialogbar{padding:10px;gap:9px}.dialogbar .tools{gap:6px}.credit{margin-top:25px}.present{flex-wrap:wrap;gap:10px}.mapnames{left:7px;right:7px;top:7px}.mapnames span{font-size:11px;padding:5px 7px}.maptext h3{font-size:23px}.heading h2,.closing h2{font-size:31px}.topicrow{margin-bottom:13px}.plate .fine{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
 </head>
-<body>
-  <dialog aria-label="Figure viewer"><div class="zoom-tools"><button aria-label="Zoom out">−</button><button aria-label="Zoom in">+</button><button>Close</button></div><div class="zoom-area" tabindex="0"></div></dialog>
-  <a class="skip-link" href="#content">Skip to content</a>
-  <div class="shell editorial">
-    <header>
-      <a class="brand" href="/">Xijing Wang</a>
-      <nav aria-label="Main navigation">
-        <a href="/" aria-current="page">Research</a><a href="/publications/">Publications</a><a href="/projects/">Projects</a><a href="/design/">Design</a><a href="/about/">About</a><a href="/cv/">CV</a>
-      </nav>
-    </header>
-    <main id="content" tabindex="-1"><article class="page detail" data-research-project="common-ground">
-    <a class="back-link" href="/">← Back to Research</a>
-    <p class="field">Multimodal AI / Multi-Agent Systems · Course-based Research</p>
-    <h1>Common Ground</h1>
-    <p class="detail-subtitle">Multimodal AI and Multi-Agent Reasoning for Urban Design</p>
-    <p class="detail-copy">Uses Beijing’s Wudaokou as a course case study for multimodal site analysis and stakeholder-based evaluation of urban design decisions.</p>
-    <section class="evidence"><h2>Research framework</h2><p class="detail-copy">The paper proposes linking multimodal site analysis, stakeholder-role evaluation and parametric representation.</p></section><section class="evidence"><h2>Case study</h2><p class="detail-copy">The course study used Python visualizations and a simulated discussion among four stakeholder roles to evaluate an existing design.</p></section>
-    <section class="evidence" aria-labelledby="evidence-heading">
-      <h2 id="evidence-heading">Wudaokou case demonstration</h2>
-      <p class="detail-copy">The course paper illustrates how maps, imagery and planning text could inform a design brief, with Wudaokou as its worked example.</p>
-      <div class="evidence-grid">
-        <figure><img draggable="false" src="/media/common-ground-case.webp" alt="Existing Wudaokou design rendering used as an input to the course case study" width="1600" height="824" loading="lazy" decoding="async"><figcaption>Existing Wudaokou design rendering used as an input to the course case study</figcaption></figure>
-      </div>
-
-
-    </section>
-
-  </article></main>
-    <footer class="footer"><span>© 2026 Xijing Wang</span></footer>
-  </div>
-</body>
-</html>
+<body><a href="#content" class="skip">Skip to content</a>
+<div class="wrap"><header><a class="brand" href="/">Xijing Wang</a><nav aria-label="Main navigation"><a href="/" aria-current="page">Research</a><a href="/publications/">Publications</a><a href="/projects/">Projects</a><a href="/design/">Design</a><a href="/about/">About</a><a href="/cv/">CV</a></nav></header>
+<main id="content" tabindex="-1">
+<div class="top between"><a class="back-link" href="/">← Back to Research</a><div class="meta">Wudaokou, Beijing <i></i> Fall 2024</div></div>
+<div class="mast"><h1>Common Ground</h1><p class="subtitle">Multimodal AI and Multi-Agent Reasoning for Urban Design</p></div>
+<figure>
+<div class="cover"><img id="parkView" src="/media/common-ground/bajia-park.webp" width="2007" height="1034" alt="Aerial rendering of the proposed circular plaza at Bajia Park among lawns, paths and trees in Wudaokou.">
+<div id="pins" aria-label="Stakeholder voices"></div>
+<div class="coverfoot between"><div class="row"><span data-icon="place"></span>Bajia Park · Wudaokou design proposal</div><div class="tools"><button class="glass toggle" aria-label="Hide roles" aria-pressed="true" id="toggle"><b data-icon="eye"></b><span>Hide roles</span></button><button class="glass" data-view="parkView" data-icon="expand" aria-label="Enlarge park rendering"></button></div></div>
+</div>
+<figcaption class="between"><span>Select a role to follow the simulated discussion.</span><span class="onlywide">Urban Design Theory · Tsinghua University</span></figcaption></figure>
+<div class="intro"><div><div class="eyebrow">Research question</div><h2>How do different stakeholders read the same urban plan?</h2></div>
+<div><p>I revisited an urban design proposal I worked on in Wudaokou, Beijing. I compared a multimodal model’s reading of the district with my site drawings and examined how four simulated stakeholders responded to a brief for housing, a commercial center and a sports park.</p><div class="authors"><b>Xijing Wang</b> &amp; Tao Yang <span>(corresponding author)</span><br><span>Course research · School of Architecture, Tsinghua University</span></div></div></div>
+<div class="links"><a href="#discussion">Discussion <i data-icon="down"></i></a><a href="#site">Site analysis <i data-icon="down"></i></a><a href="#design">Design critique <i data-icon="down"></i></a></div>
+<section id="discussion">
+<div class="heading"><div><div class="eyebrow">Multi-Agent Reasoning Lab</div><h2>Four voices, one proposal</h2></div><p>In the simulated exchange, a resident asks to help shape the plan. A government official proposes a forum, and an investor backs it. Follow that idea by selecting Participation, or choose another issue.</p></div>
+<div id="topics" class="topicrow" aria-label="Follow an issue"></div>
+<div class="labgrid" id="reader" tabindex="-1">
+<div class="wheel" id="wheel"></div>
+<div class="score"><div class="between"><div class="who row" id="who"></div><button id="lang" class="lang" aria-label="Read original Chinese">中文原文</button></div>
+<div class="quotearea" aria-live="polite"><blockquote id="quote"></blockquote><div class="fine" id="position"></div></div>
+<div class="steps"><button class="round play" id="play" data-icon="play" aria-label="Play excerpt"></button><button class="round" id="prev" aria-label="Previous statement" data-icon="left"></button><div class="strip" id="strip"></div><button class="round" id="next" aria-label="Next statement" data-icon="right"></button></div>
+<div class="readout" id="readout"></div></div></div>
+<div class="issue-note muted"><div>Numbers follow the order of the excerpt. The topic labels group related remarks for this interactive reading.</div><button class="textbtn" id="full">Read the bilingual transcript <i data-icon="expand"></i></button></div>
+</section>
+<section id="site">
+<div class="heading"><div><div class="eyebrow">Multimodal site analysis</div><h2>Where could the campuses connect?</h2></div><p>The model flagged a shortage of public space. My drawings locate a specific barrier. Several university compounds border the same corridor, yet their open spaces offer few places for people from different campuses to meet.</p></div>
+<div class="mapgrid">
+<figure><div class="swipe" id="compare"><img src="/media/common-ground/campus-existing.webp" width="552" height="524" loading="lazy" alt="Campus compounds shaded in pink along the project corridor."><img class="after" loading="lazy" src="/media/common-ground/campus-proposed.webp" width="552" height="524" alt="Proposed connections across campuses and three shared activity spaces in orange."><div class="mapnames"><span>Existing barriers</span><span>Proposed links</span></div><div class="splitter"><span data-icon="both"></span></div><input type="range" id="reveal" min="0" max="100" value="48" aria-label="Reveal existing conditions from the left"></div>
+<figcaption>Drag the divider across my site drawings. The orange arrows mark proposed meeting points along the corridor.</figcaption></figure>
+<div class="maptext"><div class="eyebrow">Model input</div><div class="fabric"><img src="/media/common-ground/figure-ground-panels.webp" width="992" height="218" loading="lazy" alt="Four panels of the building footprints shown in the paper."></div>
+<h3>What can a footprint reveal?</h3><p>I asked the model to interpret building footprints alongside geographic information about Wudaokou. It flagged congestion, limited public space, fragmented urban fabric and gaps in pedestrian routes.</p>
+<div class="rule"><h3>What needs a closer look?</h3><p>Building footprints show where blocks separate. Finding out whether a pedestrian can cross a campus boundary also requires information about gates, access rules and the route at street level.</p></div>
+<button class="textbtn" aria-label="View the original prompt and analysis" data-view="fabricFull">View the original prompt and analysis <i data-icon="expand"></i></button></div></div>
+<img id="fabricFull" src="/media/common-ground/figure-ground-analysis.webp" hidden loading="lazy" alt="Original Chinese prompt, figure-ground images and four analytical observations">
+<details class="sheet"><summary>Open the design drawings</summary><button class="art" data-view="regional"><img id="regional" loading="lazy" src="/media/common-ground/regional-context.webp" alt="Regional context, current problems and design strategy across Haidian campuses"></button><figcaption>Regional context, campus boundaries and the proposed network of shared spaces.</figcaption><button class="art" data-view="analysis"><img id="analysis" loading="lazy" src="/media/common-ground/site-analysis.webp" alt="Five original design studies of spatial structure, open space, landscape, urban nodes and transport"></button><figcaption>From left to right, spatial structure, open space, landscape, activity centers and circulation.</figcaption></details>
+</section>
+<section id="design"><div class="heading"><div><div class="eyebrow">Design critique</div><h2>Three sites, three critiques</h2></div><p>I asked a model to review three renderings from an earlier studio project. For each site, I paired its observations and suggestions with a new question for fieldwork.</p></div>
+<div class="between site-hint"><span class="muted">Choose a view to read its critique.</span><button id="plateOpen" aria-label="Enlarge selected design" class="textbtn">Enlarge <i data-icon="expand"></i></button></div>
+<div class="plates">
+<article class="plate"><button data-plate="0"><span class="plate-image"><img id="site0" alt="Bajia Park and its circular central plaza" loading="lazy" width="2007" height="1034"></span><span class="plabel">Bajia Park <i data-icon="plus"></i></span><span class="fine">North · Public space</span></button></article>
+<article class="plate"><button data-plate="1"><span class="plate-image"><img id="site1" alt="New East Gate with an elevated pedestrian deck and the railway in front" loading="lazy" width="2007" height="1043" src="/media/common-ground/new-east-gate.webp"></span><span class="plabel">New East Gate <i data-icon="plus"></i></span><span class="fine">Center · Pedestrian access</span></button></article>
+<article class="plate"><button data-plate="2"><span class="plate-image"><img id="site2" alt="Circular interchange above a road at the southern end of Wudaokou" loading="lazy" width="2000" height="1045" src="/media/common-ground/transport-interchange.webp"></span><span class="plabel">Wudaokou <i data-icon="plus"></i></span><span class="fine">South · Transit interchange</span></button></article>
+</div><div id="critique" class="platecopy" aria-live="polite"></div>
+</section>
+</main>
+<footer class="between"><a class="back-link" href="/">← Back to Research</a><small>© Xijing Wang</small></footer></div>
+<dialog id="modal" aria-labelledby="mtitle"><div class="dialogbar between"><span id="mtitle"></span><div class="tools"><button id="zoom" aria-label="Zoom in" class="round" data-icon="plus"></button><button class="round" id="close" aria-label="Close" data-icon="x"></button></div></div><div class="viewer" id="viewer"></div></dialog>
+<template id="sources"><div class="snips"><img loading="lazy" src="/media/common-ground/stakeholder-statements.webp" alt="Original Chinese statements from the four roles"><img loading="lazy" src="/media/common-ground/stakeholder-responses.webp" alt="Original Chinese responses from the four roles"></div></template>
+<script>
+const $=id=>document.getElementById(id),all=q=>Array.from(document.querySelectorAll(q));
+const icons={place:'M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0M14.5 10a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0',eye:'M2 12Q12-4 22 12Q12 28 2 12M15 12a3 3 0 1 1-6 0a3 3 0 1 1 6 0',off:'M3 3l18 18M4 9l-2 3q6 10 15 6M8 6q8-4 14 6l-2 3',expand:'M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6',down:'M12 4v16M5 13l7 7 7-7',jump:'M5 5l14 14M7 19h12V7',left:'M15 5l-7 7 7 7',right:'M9 5l7 7-7 7',both:'M8 7l-5 5 5 5M16 7l5 5-5 5',plus:'M5 12h14M12 5v14',minus:'M5 12h14',x:'M5 5l14 14M19 5L5 19',play:'M7 5l12 7-12 7Z',pause:'M8 5v14M16 5v14',planner:'M4 19l1-5L16 3l5 5-11 11-6 1ZM13 6l5 5M4 20h16',resident:'M3 11l9-8 9 8M5 10v11h14V10M10 21v-7h4v7',government:'M2 9l10-6 10 6H2ZM6 12v6M12 12v6M18 12v6M3 21h18',investor:'M4 18v-4M10 18v-7M16 18v-4M22 18V6M3 10l6-5 6 4 6-6'};
+function ic(n){return '<svg aria-hidden="true" class="ico '+n+'" viewBox="0 0 24 24"><path d="'+icons[n]+'"/></svg>'}
+all('[data-icon]').forEach(b=>b.innerHTML=ic(b.dataset.icon));
+const roles=['Planner','Resident','Government','Investor'],colors=['#008eb5','#8355ce','#d66b13','#647487'];
+const speech=[
+['My proposal includes a new residential district with modern facilities and convenient transport links. We also plan to build a commercial center and a park to make the area more attractive and improve residents’ quality of life.','我提出的设计方案包括一个新的住宅区，配备有现代化的设施和便利的交通连接。此外，我们还计划建设一个新的商业中心和公园，以提高该地区的吸引力和居民的生活质量。'],
+['That sounds promising, but safety and comfort at home matter most to us. How will you manage noise and provide greenery in the residential area? Convenient public transport is also a major concern.','听起来不错，但我们最关心的是居住环境的安全和舒适。住宅区的噪音控制和绿化如何？此外，公共交通的便利性也是我们非常关心的问题。'],
+['I share the residents’ concerns. We also need to ensure the project complies with planning regulations and avoids putting too much pressure on existing infrastructure. We should consider its economic benefits and make sure it brings growth to the district.','我同意居民的关切。此外，我们需要确保这个项目符合城市规划法规，不会对现有的基础设施造成过大压力。同时，我们也需要考虑项目的经济效益，确保它能为地区带来增长。'],
+['From an investor’s perspective, how do the costs compare with the benefits? How can we secure a return on our investment? What is the project’s market potential, especially in the current economy?','从投资的角度来看，这个项目的成本效益比是多少？我们如何确保投资的回报？此外，项目的市场潜力如何，特别是在当前经济环境下？'],
+['Our preliminary cost-benefit analysis suggests the project is viable over the long term. We will work with the transport department to make public transit convenient. We will use the latest technology and design standards to address noise and landscaping.','我们已经进行了初步的成本效益分析，结果显示这个项目在长期内是可行的。我们也将与交通部门合作，确保公共交通的便利性。至于噪音控制和绿化，我们将采用最新的技术和设计标准来最小化影响。'],
+['We would like more opportunities to take part in the design process so our needs and concerns receive full consideration. We propose a residents’ advisory committee to participate directly in planning.','我们希望在设计过程中有更多的参与机会，确保我们的需求和担忧得到充分考虑。我们建议成立一个居民咨询委员会，直接参与到规划过程中。'],
+['That is a good idea. We could set up a forum where residents, investors and planners can talk and negotiate directly. We will also ensure the project meets all legal requirements and carry out the necessary environmental impact assessment.','这是一个好主意。我们可以设立一个多方参与的咨询平台，让居民、投资者和规划师都能直接交流和协商。同时，我们也会确保项目符合所有法规要求，并进行必要的环境影响评估。'],
+['I support this forum. It would help us understand the project better, make the process more transparent and build public trust. I am willing to discuss the investment details further and consider taking part.','我支持这个多方参与的咨询平台。这不仅能帮助我们更好地理解项目，也能增加项目的透明度和公众信任。我愿意进一步讨论投资细节，并考虑参与这个项目。']
+];
+const themes=[
+['Participation','#985bc6',[5,6,7],'A residents’ committee becomes a proposal for a wider forum. The investor supports it, leaving the terms of participation open.'],
+['Transit access','#00a5b9',[0,1,4],'The planner proposes transport links. The resident asks about access, and the planner proposes working with the transport department.'],
+['Noise & greenery','#44847b',[1,4],'The resident asks how noise and planting will be handled. The reply mentions design standards without specifying a noise limit or planting plan.'],
+['Public oversight','#d66b13',[2,6],'The official raises infrastructure capacity and planning rules, then adds environmental review.'],
+['Economic viability','#62728b',[2,3,4],'The official asks about growth and the investor asks about returns. The simulated planner mentions a preliminary analysis without providing figures.']
+];
+const everyone=speech.map((_,i)=>i);
+let chosen=-1,active=0,zh=false,clock=0;
+const scope=()=>chosen===-1?everyone:chosen<5?themes[chosen][2]:[chosen-5,chosen-1];
+function bubble(i){return '<span class="bubble" style="--tone:'+colors[i]+'">'+ic(roles[i].toLowerCase())+'</span>'}
+const spots=[[32,23,67,32,17],[19,54,60,18,52],[77,33,62,78,27],[69,64,54,68,59]];
+roles.forEach((r,i)=>{let b=document.createElement('button'),[x,y,h,mx,my]=spots[i];b.className='pin';b.style.cssText='--tone:'+colors[i]+';--x:'+x+'%;--y:'+y+'%;--h:'+h+'px;--mx:'+mx+'%;--my:'+my+'%';b.innerHTML=bubble(i)+r+ic('jump');b.setAttribute('aria-label','Read the '+r.toLowerCase()+' perspective');b.onclick=()=>{pick(5+i);$('reader').focus({preventScroll:true});$(matchMedia('(max-width: 800px)').matches?'topics':'discussion').scrollIntoView()};$('pins').append(b)});
+$('toggle').onclick=()=>{const hide=$('pins').hidden=!$('pins').hidden;const label=hide?'Show roles':'Hide roles';$('toggle').innerHTML=ic(hide?'off':'eye')+'<span>'+label+'</span>';$('toggle').setAttribute('aria-label',label);$('toggle').setAttribute('aria-pressed',!hide)};
+const xy=(a,r=166)=>[290+Math.cos(a*Math.PI/180)*r,233+Math.sin(a*Math.PI/180)*r];
+const start=[180,270,0,90],coords=everyone.map(i=>xy(start[i%4]+(i<4?25:65)));
+function buildWheel(){
+let out='<svg viewBox="0 0 580 466" role="group" aria-label="Four roles and eight statements connected by shared topics"><circle cx="290" cy="233" r="166" fill="#fafcfc" stroke="#dfe8e8"/>';
+for(let a=0;a<360;a+=3){let [x,y]=xy(a,187),[X,Y]=xy(a,a%15?190:194);out+='<path d="M'+x+','+y+'L'+X+','+Y+'" stroke="#a9babb" stroke-width="1"/>'}
+roles.forEach((name,i)=>{
+let a=start[i],s=xy(a+5,178),e=xy(a+85,178),tx=[99,481,481,99][i],ty=i<2?45:432;
+out+='<g class="role" data-role="'+i+'" role="button" tabindex="0" aria-label="Read both statements by '+name+'"><path class="rline" d="M'+s+' A178 178 0 0 1 '+e+'" fill="none" stroke="'+colors[i]+'" opacity=".12" stroke-width="22"/><path d="M'+s+' A178 178 0 0 1 '+e+'" fill="none" stroke="'+colors[i]+'" stroke-width="6" stroke-linecap="round"/><rect x="'+(tx-85)+'" y="'+(ty-26)+'" width="170" height="40" fill="transparent"/><text x="'+tx+'" y="'+ty+'" font-size="20" font-weight="700" letter-spacing="-.65" fill="'+colors[i]+'" text-anchor="middle">'+name+'</text></g>'});
+const hubs=[[284,332,133,'Participation'],[279,140,84,'Transit'],[287,194,167,'Noise & greenery'],[359,258,105,'Oversight'],[229,251,102,'Viability']];
+const turns=[[[274,239],[321,351],[206,325]],[[216,141],[321,126],[244,122]],[[377,150],[187,159]],[[403,268],[387,321]],[[316,312],[143,314],[155,191]]];
+themes.forEach(([name,col,ids],i)=>{
+ const [hx,hy]=hubs[i];let path=ids.map((v,j)=>'M'+coords[v]+' Q'+turns[i][j]+' '+hx+','+hy).join(' ');
+ out+='<g class="thread" data-topic="'+i+'" role="button" tabindex="0" aria-label="Follow '+name+'"><path class="wire" d="'+path+'" fill="none" stroke-width="3.5" stroke="'+col+'" stroke-linecap="round"/><path d="'+path+'" fill="none" stroke="transparent" stroke-width="19"/></g>';
+});
+hubs.forEach(([x,y,w,txt],i)=>{let tone=themes[i][1];out+='<g class="hub" data-topic="'+i+'" transform="translate('+x+','+y+')" aria-hidden="true"><rect x="'+(-w/2)+'" y="-17" width="'+w+'" height="34" rx="17" fill="white" stroke="'+tone+'" stroke-width="1.5"/><text y="5.8" fill="#24383d" font-size="16.5" letter-spacing="-.38" text-anchor="middle">'+txt+'</text></g>'});
+coords.forEach(([x,y],i)=>{let tone=colors[i%4];out+='<g class="node" data-node="'+i+'" transform="translate('+x+' '+y+')" tabindex="0" role="button" aria-label="'+roles[i%4]+', statement '+(i+1)+'"><circle class="halo" r="32" fill="'+tone+'" opacity="0"/><circle class="nring" r="25" fill="white" stroke="'+tone+'" stroke-width="2"/><circle r="20" fill="'+tone+'"/><text y="6" fill="white" font-size="17" text-anchor="middle" font-weight="700">'+(i+1)+'</text></g>'});
+$('wheel').innerHTML=out+'</svg>';
+all('.node,.thread,.role,.hub').forEach(el=>{el.onclick=()=>{let d=el.dataset;if(d.role!=null)pick(5+ +d.role);else if(d.topic!=null)pick(+d.topic);else{stop();if(!scope().includes(+d.node))chosen=-1;active=+d.node;render()}};el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el.onclick()}}});
+}
+function pick(i){stop();chosen=i;active=scope()[0];render()}
+function stop(){clearInterval(clock);clock=0;$('play').innerHTML=ic('play');$('play').setAttribute('aria-label','Play excerpt')}
+function render(){
+ const seq=scope(),pos=seq.indexOf(active),r=active%4;
+ all('.node').forEach((el,i)=>{el.style.opacity=seq.includes(i)?1:.43;el.querySelector('.nring').style.strokeWidth=active===i?3:0;el.querySelector('.halo').setAttribute('opacity',active===i?.18:0);el.setAttribute('aria-pressed',i===active)});
+ all('.role').forEach((el,i)=>el.setAttribute('aria-pressed',chosen===i+5));
+ all('.thread').forEach((el,i)=>{let match=chosen===i||(chosen>=5&&themes[i][2].some(v=>seq.includes(v)));let hub=all('.hub')[i];hub.style.opacity=chosen===-1||match?1:.42;hub.querySelector('rect').setAttribute('fill',match?['#8045ab','#007882','#377369','#ae4c07','#50617d'][i]:'#ffffff');hub.querySelector('text').setAttribute('fill',match?'#ffffff':'#24383d');let line=el.querySelector('.wire');line.setAttribute('opacity',chosen===-1?.84:match?1:.1);line.setAttribute('stroke-width',match?5:3.5)});
+ all('#topics button').forEach((b,i)=>b.setAttribute('aria-pressed',i-1===chosen));
+ $('who').innerHTML=bubble(r)+roles[r];$('quote').lang=zh?'zh':'en';$('quote').textContent='“'+speech[active][+zh]+'”';
+ $('lang').textContent=zh?'English':'中文原文';$('lang').setAttribute('aria-label',zh?'Read English translation':'Read original Chinese');
+ $('position').textContent='Statement '+(active+1)+' of 8  ·  '+(active<4?'Opening remarks':'Responses')+'  ·  '+(zh?'Original Chinese':'English translation');
+ $('prev').disabled=pos===0;$('next').disabled=pos===seq.length-1;
+ let current=chosen<0?['Issues in this statement',themes.filter(t=>t[2].includes(active)).map(t=>t[0]).join('  ·  ')]:chosen<5?[themes[chosen][0],themes[chosen][3]]:[roles[r]+' perspective', ['The planner introduces the proposal and responds to questions about access, cost and noise.','The resident moves from concerns about daily life to a request for a formal voice in planning.','The official connects planning compliance and infrastructure capacity with public consultation.','The investor moves from financial questions to support for an open consultation process.'][r]];
+ $('readout').innerHTML='<strong>'+current[0]+'</strong>'+current[1];$('strip').innerHTML='';
+ seq.forEach(i=>{let b=document.createElement('button');b.style.setProperty('--tone',colors[i%4]);b.setAttribute('aria-label','Statement '+(i+1)+' by '+roles[i%4]);b.setAttribute('aria-pressed',i===active);b.onclick=()=>{stop();active=i;render();$('strip').children[seq.indexOf(active)].focus({preventScroll:true})};$('strip').append(b)})
+}
+[['All voices'],...themes].forEach(([name,col],i)=>{let b=document.createElement('button');b.innerHTML=(col?'<span class="dot" style="--tone:'+col+'"></span>':'')+name;b.onclick=()=>pick(i-1);$('topics').append(b)});
+$('prev').onclick=()=>{stop();active=scope()[scope().indexOf(active)-1];render()};
+$('next').onclick=()=>{stop();active=scope()[scope().indexOf(active)+1];render()};
+$('lang').onclick=()=>{zh=!zh;render()};
+$('play').onclick=()=>{if(clock)return stop();let s=scope();if(active===s.at(-1))active=s[0];render();$('play').innerHTML=ic('pause');$('play').setAttribute('aria-label','Pause excerpt');clock=setInterval(()=>{active=s[s.indexOf(active)+1];render();if(active===s.at(-1))stop()},13000)};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});buildWheel();render();
+$('reveal').oninput=e=>{$('compare').style.setProperty('--split',e.target.value+'%');let a=$('compare').querySelectorAll('.mapnames span');a[0].style.opacity=e.target.value<25?0:1;a[1].style.opacity=e.target.value>75?0:1};
+const caseText=[
+['The central plaza gives residents a place to gather and helps build neighborhood ties.','Introduce a sculpture or fountain to draw people into the open lawn.','Which parts of the lawn are quiet by choice, and where do people already stop on the way to the plaza?'],
+['An elevated deck and skywalks carry pedestrians across a triangular site shaped by diagonal streets.','Use related materials and colors across façades to give the buildings a more coherent appearance.','How does a person using a wheelchair get from the elevated walkway to the street below?'],
+['A circular hub spans several blocks, bringing rail services together and making room for activity around the interchange.','Coordinate benches, lights and signs across the commercial streets.','At which exits would a pedestrian need directions to find the next transit connection?']
+];
+$('site0').src=$('parkView').src;
+let place=0;
+function selectPlate(i){place=i;all('.plate').forEach((el,k)=>{if(i===k)el.setAttribute('aria-current','true');else el.removeAttribute('aria-current');el.querySelector('button').setAttribute('aria-pressed',k===i);el.querySelector('.plabel i').innerHTML=ic(i===k?'expand':'plus')});$('critique').innerHTML=caseText[i].map((t,k)=>'<div><h4>'+['Model observation','Model suggestion','New field question'][k]+'</h4><p>'+t+'</p></div>').join('')}
+all('[data-plate]').forEach((b,i)=>b.onclick=()=>{if(place===i)show('site'+i);else selectPlate(i)});$('plateOpen').onclick=()=>show('site'+place);selectPlate(2);
+const modal=$('modal'),view=$('viewer');
+function pop(title,canZoom){stop();$('mtitle').textContent=title;$('zoom').hidden=!canZoom;view.classList.remove('big');setZoomIcon(false);modal.showModal();view.scrollTo(0,0);$('close').focus({preventScroll:true})}
+function setZoomIcon(big){$('zoom').setAttribute('aria-label',big?'Zoom out':'Zoom in');$('zoom').innerHTML=ic(big?'minus':'plus')}
+function zoom(){let big=view.classList.toggle('big');setZoomIcon(big);if(big)view.scrollTo((view.scrollWidth-view.clientWidth)/2,(view.scrollHeight-view.clientHeight)/2);else view.scrollTo(0,0)}
+function show(id){let s=$(id),a=new Image();a.src=s.src;a.alt=s.alt;view.replaceChildren(a);view.style.setProperty('--big','min(2600px, max(145vw, 970px))');a.onclick=zoom;pop(s.alt,true)}
+$('zoom').onclick=zoom;$('close').onclick=()=>modal.close();modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});modal.onclose=()=>view.replaceChildren();
+all('[data-view]').forEach(b=>{b.onclick=()=>show(b.dataset.view);if(!b.getAttribute('aria-label'))b.setAttribute('aria-label','Enlarge '+$(b.dataset.view).alt)});
+$('full').onclick=()=>{view.innerHTML='<div class="transcript"><h3>Design brief</h3><p>Wudaokou is planning an urban design project to improve residents’ quality of life, support economic development and bring more activity to the district. Discuss the preliminary proposal for new housing, a commercial center and a sports park.</p><p lang="zh">北京市五道口地区拟进行城市设计，以提高居民生活质量、促进经济发展，提高五道口城市活力。目前城市设计师提出了一个初步设计方案，包括新建住宅区、商业中心和体育公园，请进行讨论。</p><h3 style="margin-top:32px">Discussion excerpt</h3>'+speech.map(([en,cn],i)=>'<article><div class="row">'+bubble(i%4)+'<b>'+roles[i%4]+'</b> · '+(i<4?'Opening':'Response')+'</div><p>'+en+'</p><p lang="zh">'+cn+'</p></article>').join('')+'<h3 style="margin-top:34px">Original excerpt</h3></div>';view.firstChild.append($('sources').content.cloneNode(true));pop('Stakeholder discussion · English and Chinese',false)};
+</script><style>@media(max-width:680px){.onlywide{display:none}.cover+figcaption{font-size:11px}.plate .plabel{line-height:1.45}.links a{justify-content:space-between;padding-right:14px}}#reader:focus{outline:none}.wheel .role[aria-pressed=true] .rline{opacity:.36}.wheel .hub{cursor:pointer}.hub:hover rect{stroke-width:3}.wheel .node:hover .halo{opacity:.22}.topicrow button[aria-pressed=true] .dot{outline:1px solid #ffffff88}.score{padding-bottom:16px}.quotearea{min-height:240px}.quotearea .fine{padding-bottom:14px}.role text{pointer-events:none}h2{text-wrap:balance}
+@media(min-width:1000px){.labgrid{min-height:538px}.readout{min-height:122px}.score{padding-top:33px}.quotearea{min-height:266px}}
+@media(max-width:800px){.quotearea{min-height:0}.score{padding-bottom:0}.wheel svg{width:100%}.wheel .role text{font-size:22px}.wheel .node text{font-size:20px}.wheel .hub text{font-size:17.5px}.topicrow{scroll-margin-top:0}}
+@media(max-width:600px){.topicrow{display:grid;grid-template-columns:1fr 1fr}.topicrow button{justify-content:center}.wheel svg{width:106%;flex-shrink:0}.score{padding-top:14px}.wheel{padding:3px 0 8px}.readout{margin-top:14px}.intro h2{font-size:25px}.credit p{font-size:13px}.score blockquote{font-size:18px}.mapnames span{font-size:10px}}
+</style></body></html>
