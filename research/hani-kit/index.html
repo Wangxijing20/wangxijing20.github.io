@@ -1,51 +1,35 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HANI KIT · Xijing Wang</title>
+<meta name="description" content="HANI KIT connects printed markers on a foldable cube to augmented reality views of Hani houses, their construction and ritual gestures.">
+<link rel="canonical" href="https://wangxijing20.github.io/research/hani-kit/">
+<link rel="stylesheet" href="./hani.css"><script defer src="./hani.js"></script></head><body><a class="skip" href="#content">Skip to content</a><div class="shell">
+<header><a class="brand" href="/">Xijing Wang</a><nav class="nav" aria-label="Main navigation"><a href="/">Research</a><a href="/publications/">Publications</a><a href="/projects/">Projects</a><a href="/about/">About</a><a href="/cv/">CV</a></nav></header>
+<main id="content" tabindex="-1" data-research-project="hani-kit"><div class="hero" id="overview">
+<div class="headrow"><h1>HANI KIT</h1><p>How can a foldable cube help someone look inside a traditional Hani house?</p></div>
+<video id="film" src="./assets/hero-demo.mp4" muted autoplay loop playsinline preload="auto" aria-label="HANI KIT project film"></video>
 
-  <script defer src="/viewer.js"></script>
-  <meta name="theme-color" content="#ffffff">
-  <title>HANI KIT · Xijing Wang</title>
-  <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="/site.css">
-</head>
-<body>
-  <dialog aria-label="Figure viewer"><div class="zoom-tools"><button aria-label="Zoom out">−</button><button aria-label="Zoom in">+</button><button>Close</button></div><div class="zoom-area" tabindex="0"></div></dialog>
-  <a class="skip-link" href="#content">Skip to content</a>
-  <div class="shell editorial">
-    <header>
-      <a class="brand" href="/">Xijing Wang</a>
-      <nav aria-label="Main navigation">
-        <a href="/" aria-current="page">Research</a><a href="/publications/">Publications</a><a href="/projects/">Projects</a><a href="/about/">About</a><a href="/cv/">CV</a>
-      </nav>
-    </header>
-    <main id="content" tabindex="-1"><article class="page detail" data-research-project="hani-kit">
-    <a class="back-link" href="/">← Back to Research</a>
-    <p class="field">Augmented Reality / Tangible Interaction</p>
-    <h1>HANI KIT</h1>
-    <p class="detail-subtitle">A tangible interface to cultural heritage</p>
-    <p class="detail-copy">Exploring traditional architecture through marker-based augmented reality, interactive models and physical objects.</p>
-
-    <section class="evidence" aria-labelledby="evidence-heading">
-      <h2 id="evidence-heading">Physical markers and phone AR</h2>
-      <p class="detail-copy">A phone camera reads a physical marker and displays an architectural model. The demonstration stills show the marker setup and the model displayed on the phone.</p>
-      <div class="evidence-grid">
-        <figure><img draggable="false" src="/media/hani.webp" alt="A phone displaying an AR architectural model beside a printed marker and physical model" width="526" height="387" loading="lazy" decoding="async"><figcaption>Phone AR with the physical marker in view</figcaption></figure><figure><img draggable="false" src="/media/hani-model.webp" alt="Phone AR footage with separated layers of a building over the physical marker" width="218" height="379" loading="lazy" decoding="async"><figcaption>Architectural layers in the AR model</figcaption></figure>
-      </div>
-
-      <figure class="motion">
-    <video controlslist="nodownload" draggable="false" controls playsinline preload="none" width="1280" height="942"
-      poster="/media/hani.webp" aria-label="A physical marker and a phone displaying the architectural AR model">
-      <source src="/media/hani-ar.mp4" type="video/mp4">
-      <track kind="captions" src="/media/hani-ar.vtt" srclang="en" label="English" default>
-    </video>
-    <figcaption>A physical marker and a phone displaying the architectural AR model.</figcaption>
-  </figure>
-    </section>
-
-  </article></main>
-    <footer class="footer"><span>© 2026 Xijing Wang</span></footer>
-  </div>
-</body>
-</html>
+</div>
+<nav class="toc" aria-label="Explore HANI KIT"><a href="#overview">Film</a><a href="#toolkit">The toolkit</a><a href="#ar">AR interactions</a><a href="#drawings">Drawings</a><a href="#knowledge">Hani houses</a></nav>
+<section id="toolkit">
+<h2>A physical object becomes a spatial interface.</h2><p class="section-intro">Fold, turn and scan the printed surfaces to reveal architectural content anchored to a visual marker.</p>
+<div class="split"><figure class="kitfig"><button class="image-btn" data-zoom="kit-folding-states.jpg" aria-label="Enlarge folding states"><img loading="lazy" decoding="async" src="./assets/kit-folding-states.jpg" alt="Three shapes of the foldable toolkit"></button><figcaption class="caption">Folding states · original design rendering</figcaption></figure><div><figure class="markerfig"><button class="image-btn" data-zoom="printed-marker-faces.jpg" aria-label="Enlarge marker faces"><img loading="lazy" decoding="async" src="./assets/printed-marker-faces.jpg" alt="Printed faces with cultural and architectural motifs"></button><figcaption class="caption">Printed cultural markers</figcaption></figure><div class="detail-row"><strong>Physical input</strong><p>Manipulation of foldable printed surfaces.</p></div><div class="detail-row"><strong>Digital content</strong><p>Architectural models, spatial views and cultural explanations.</p></div></div></div>
+<div class="logic" aria-label="Interaction mechanism"><div><strong>Printed marker</strong><span>Physical image target</span></div><div class="arrow" aria-hidden="true">→</div><div><strong>Image registration</strong><span>Vuforia image target in Unity</span></div><div class="arrow" aria-hidden="true">→</div><div><strong>Spatial interpretation</strong><span>Model view or cultural content</span></div></div>
+</section>
+<section id="ar"><h2>Reveal the hidden structure.</h2>
+<p class="section-intro">A printed floor plan, a pair of arrows and a human figure each open a different view through the phone.</p>
+<article id="sectioning-demo"><h3>Sectioning</h3><div class="pair "><figure class=""><figcaption class="minihead">Interaction sequence<span id="media2Time"></span></figcaption><video muted autoplay loop playsinline id="media2" data-film="media2.mp4" aria-label="Sectioning · Interaction sequence" style="aspect-ratio:16/9"></video></figure><figure class="recorded"><figcaption class="minihead">On the phone<span id="sectioningTime"></span></figcaption><video muted autoplay loop playsinline id="sectioning" data-film="sectioning.mp4" aria-label="Sectioning · On the phone" style="aspect-ratio:16/9"></video></figure><div class="notes"><div><p>Watch the printed strip beside the cube. As the hand moves it across the plan, a cut through the house comes into view on the phone.</p><button class="locate" data-plate="1" data-area="1">Trace the section in the interface drawing ↓</button></div><div class="seeks"><button data-target="sectioning" data-at="0"><b>00:00</b>Find the floor plan</button><button data-target="sectioning" data-at="5.69"><b>00:05</b>Move the printed strip</button><button data-target="sectioning" data-at="15.17"><b>00:15</b>Inspect the section</button></div></div></div></article>
+<article id="exploded-demo"><h3>Exploded view</h3><div class="pair vertical"><figure class=""><figcaption class="minihead">Interaction sequence<span id="media1Time"></span></figcaption><video muted autoplay loop playsinline id="media1" data-film="media1.mp4" aria-label="Exploded view · Interaction sequence" style="aspect-ratio:16/9"></video></figure><figure class="recorded"><figcaption class="minihead">On the phone<span id="exploded-viewTime"></span></figcaption><video muted autoplay loop playsinline id="exploded-view" data-film="exploded-view.mp4" aria-label="Exploded view · On the phone" style="aspect-ratio:29/60"></video></figure><div class="notes"><div><p>The roof lifts away from the house. The gaps between layers make it easier to see where the timber frame sits in relation to the floor and walls.</p><button class="locate" data-plate="0" data-area="1">Compare the building models ↓</button></div><div class="seeks"><button data-target="exploded-view" data-at="6.5"><b>00:06</b>View the assembled house</button><button data-target="exploded-view" data-at="10.1"><b>00:10</b>Separate the layers</button><button data-target="exploded-view" data-at="26.6"><b>00:26</b>Inspect the axonometric view</button></div></div></div></article>
+<article id="cultural-markers"><h3>Cultural markers</h3><div class="pair culture"><figure class=""><figcaption class="minihead">Interaction sequence<span id="media3Time"></span></figcaption><video muted autoplay loop playsinline id="media3" data-film="media3.mp4" aria-label="Cultural markers · Interaction sequence" style="aspect-ratio:16/9"></video></figure><figure class="portrait full"><figcaption class="minihead">Full sequence<span id="cultural-interactionTime"></span></figcaption><video muted autoplay loop playsinline id="cultural-interaction" data-film="cultural-interaction.mp4" aria-label="Cultural markers · Full sequence" style="aspect-ratio:29/64"></video></figure><figure class="portrait near"><figcaption class="minihead">Close-up<span id="cultural-markerTime"></span></figcaption><video muted autoplay loop playsinline id="cultural-marker" data-film="cultural-marker.mp4" aria-label="Cultural markers · Close-up" style="aspect-ratio:29/64"></video></figure><div class="notes"><div><p>A turn of the cube brings a new motif into view. A figure appears above the printed surface and performs a gesture from a Hani ritual.</p><button class="locate" data-plate="0" data-area="2">See how the figure was rigged ↓</button></div><div class="seeks"><button data-target="cultural-interaction" data-at="19.81"><b>00:19</b>Full sequence · Handle the kit</button><button data-target="cultural-interaction" data-at="61.07"><b>01:01</b>Full sequence · See the figure in AR</button><button data-target="cultural-marker" data-at="9.65"><b>00:09</b>Close-up · Turn the cube</button><button data-target="cultural-marker" data-at="18.3"><b>00:18</b>Close-up · Follow the gesture</button></div></div></div></article>
+</section>
+<section id="drawings"><h2>From a printed mark to a model.</h2>
+<p class="section-intro" id="boardIntro"></p>
+<div class="switch" id="plates" role="group" aria-label="Project drawings"><button>Technical drawing</button><button>Interface flow</button></div>
+<div id="viewer">
+<div class="toolrow"><div class="zoomtools" id="regions"></div><div class="zoomtools grp"><button aria-label="Zoom out" id="minus">−</button><output id="level">1×</output><button aria-label="Zoom in" id="plus">+</button><button id="expand" aria-label="Expand drawing" title="Expand drawing">⛶</button></div></div>
+<div id="atlas" class="atlas" tabindex="0" role="group" aria-label="Drawing. Click to enlarge, drag to pan, use plus or minus to zoom and 0 to reset."><img loading="lazy" decoding="async" id="sheet" alt="" draggable="false"></div>
+<div class="boardnote"><span id="insight"></span><small id="res"></small></div>
+</div></section>
+<section id="knowledge"><div class="cardrow"><div><h2>Under the roof.</h2><p class="context">What does a raised floor do? In the stilt house, it lifts the living space above damp ground. In the mushroom house, the section shows where people live and where animals shelter.</p><p class="context">The bilingual cards pair each drawing with a short account of how the house is built and used.</p><button class="flat" data-zoom="exploded-axonometry-card.png">Open the axonometric card ↗</button></div><figure><button class="image-btn" data-zoom="four-architectural-types.png" aria-label="Enlarge all four architectural cards"><img loading="lazy" decoding="async" src="./assets/four-architectural-types.png" alt="Four knowledge cards with plans, sections and construction drawings"></button><figcaption class="caption">Log construction, mushroom houses, stilt houses and flat earthen roofs.</figcaption></figure></div></section>
+</main><footer class="end"><span>© 2026 Xijing Wang</span><a href="#overview">Back to film ↑</a></footer></div>
+<dialog id="zoomDialog"><button id="closeZoom">Close ×</button><img id="zoomImage" alt="Enlarged original drawing"></dialog>
+</body></html>
