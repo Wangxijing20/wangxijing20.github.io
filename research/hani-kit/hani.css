@@ -28,3 +28,6 @@ header{padding:16px 0}.hero{padding:26px 0 0}.headrow{display:flex;align-items:c
 
 .skip{position:absolute;top:-100px;left:12px;background:white;padding:10px;z-index:8}.skip:focus{top:10px}
 video:fullscreen{max-height:none;height:100%;object-fit:contain;background:black}
+
+/* Match the portfolio's BackForge-World navigation link. */
+.hero .back-link{display:inline-block;margin-bottom:28px;color:#426a64;text-decoration:underline;text-underline-offset:3px;font:15px/1.55 Arial,Helvetica,sans-serif}

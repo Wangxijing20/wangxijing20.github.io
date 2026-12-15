@@ -32,7 +32,7 @@ const preloadObserver=new IntersectionObserver(entries=>entries.forEach(e=>{
  if(e.isIntersecting){ensureVideo(e.target);preloadObserver.unobserve(e.target)}
 }),{rootMargin:'480px 0px'})
 all('[data-film]').forEach(v=>preloadObserver.observe(v))
-all('[data-plate]').forEach(b=>b.onclick=()=>{plate(+b.dataset.plate,+b.dataset.area);$('drawings').scrollIntoView()})
+all('[data-plate]').forEach(b=>b.onclick=()=>{plate(+b.dataset.plate);$('drawings').scrollIntoView()})
 all('[data-target]').forEach(b=>b.onclick=()=>{
  const v=$(b.dataset.target),t=+b.dataset.at
  ensureVideo(v);v.hold=false
@@ -44,9 +44,9 @@ all('[data-target]').forEach(b=>b.onclick=()=>{
 })
 const boards=[
  ['technical-analysis-board.png','8000 × 4500','The phone uses a printed image as a reference for placing the model. The project drawing shows the building models, the character rig and the Unity scene used to bring them onto the screen.',
- [['Full drawing',1,.5,.5,'Unity, Vuforia image targets and the mobile interface.'],['Building models',1.98,.35,.55,'The mushroom house, a group of buildings, an earthen house and a section through a dwelling.'],['Character rig',1.97,.35,.80,'The joint rig connects the animated figure to a sequence of ritual gestures.'],['Unity scene',2.55,.613,.224,'The phone preview in Unity shows the roof assembly above the floor plates.'],['Phone views',2.32,.88,.27,'The printed target and the model as seen through the phone.']]],
+ [['Full drawing',1,.5,.5,'Unity, Vuforia image targets and the mobile interface.']]],
  ['interaction-flow-board.png','9933 × 5593','The interface drawing follows two kinds of image targets. An architectural drawing leads to a section or an exploded view. A printed motif leads to a moving figure.',
- [['Full drawing',1,.5,.5,'The original wireframe maps the camera, village map and card gallery.'],['Section',1.8,.618,.233,'Follow the upper branch from building recognition to a section and a structural detail card.'],['Exploded view',2.07,.66,.337,'The second branch pairs the exploded model with an annotated axonometric drawing.'],['Cultural motifs',2.22,.53,.50,'The two pattern branches lead to different sequences of movement.'],['Gallery',1.72,.62,.84,'The gallery groups cards by building type.']]]
+ [['Full drawing',1,.5,.5,'The original wireframe maps the camera, village map and card gallery.']]]
 ]
 let active=0,k=1,x=.5,y=.5,drag=null
 const atlas=$('atlas'),img=$('sheet')
