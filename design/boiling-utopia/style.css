@@ -40,9 +40,9 @@ header nav [aria-current]{color:var(--green);text-decoration:underline;text-deco
 .play i,.bigplay i{padding-left:2px}
 .watch:hover .play,.bigplay:hover{transform:scale(1.08)}
 .hero,.art,#player{position:relative;border-radius:8px;overflow:hidden;isolation:isolate;display:block;width:100%}
-.hero{aspect-ratio:2.03;background:#101d35}
+.hero{aspect-ratio:2560/1559;background:#101d35}
 .heroView,.heroView img{width:100%;height:100%;inset:0;position:absolute;object-fit:cover;object-position:50% 54%;cursor:zoom-in}
-#day{opacity:0;transition:opacity .55s}
+#day{object-fit:contain;object-position:center;opacity:0;transition:opacity .55s}
 .light #day{opacity:1}
 .switch,.full,.bigplay{position:absolute;color:white;background:rgba(16,25,26,.62);backdrop-filter:blur(14px);border:1px solid #ffffff47;bottom:22px;right:24px}
 .switch{left:24px;right:auto;border-radius:30px;font-size:.9rem;padding:4px;gap:1px}
@@ -161,7 +161,7 @@ header .spread{min-height:60px;position:relative}
 .wrap{width:90%}.mast{padding:20px 0}.title{margin-top:15px;flex-wrap:wrap;gap:16px}
 .title p{margin-top:8px;font-size:1.03rem}
 .watch{font-size:.92rem;margin:0}.play{width:33px;height:33px}
-.hero{aspect-ratio:1.36}.heroView img{object-position:52% center}
+.heroView img{object-position:52% center}
 .switch{bottom:12px;left:12px;padding:3px}.switch button{padding:6px 10px;font-size:.85rem}
 .hero>.full{bottom:12px;right:12px;width:39px;height:39px}
 .index{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 6px;font-size:.85rem;padding:17px 0}

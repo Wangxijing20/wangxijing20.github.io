@@ -26,9 +26,7 @@ function art(el,id,cap){
 }
 $$('.art[data-img]').forEach(b=>art(b,+b.dataset.img,b.dataset.cap))
 $$('[data-open]').forEach(b=>b.onclick=()=>inspect(+b.dataset.open))
-let light=1
-const daytime=$('#day')
-daytime.src=file(0)
+let light=0
 $$('[data-light]').forEach(b=>b.onclick=()=>{
  light=Number(b.dataset.light==='night')
  $('#hero').classList.toggle('light',!light)
