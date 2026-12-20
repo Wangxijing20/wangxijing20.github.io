@@ -193,7 +193,7 @@ function draw(){let maxX=Math.max(0,(big.naturalWidth*scale*z-stage.clientWidth)
 function fit(){if(!big.naturalWidth||!dlg.open)return;scale=Math.min(stage.clientWidth/big.naturalWidth,stage.clientHeight/big.naturalHeight,1);x=y=0;z=1;draw()}
 function zoom(amount,cx=0,cy=0){let next=Math.max(1,Math.min(10,z*amount));x=cx-(cx-x)*next/z;y=cy-(cy-y)*next/z;z=next;draw()}
 function show(){let id=series[index];$('viewTitle').textContent=title[id];$('footnote').textContent=notes[id]||descriptions[U.indexOf(id)]||defs[factors.indexOf(id)]||'Scroll or pinch to zoom. Drag to pan.';big.alt=title[id];big.onload=fit;big.src=file(id);if(big.complete)fit()}
-function openArt(id,list){series=list||[B,R,N,U,groups['Visitor research'],G,['P460',...R]].find(a=>a.includes(id))||[id];index=series.indexOf(id);if(!dlg.open)dlg.showModal();show()}
+function openArt(id,list){series=list||[['V05','V04','V01','V08'],B,R,N,U,groups['Visitor research'],G,['P460',...R]].find(a=>a.includes(id))||[id];index=series.indexOf(id);if(!dlg.open)dlg.showModal();show()}
 document.addEventListener('click',e=>{let b=e.target.closest('[data-view]');if(b)openArt(b.dataset.view,b.closest('#shelf')?archive:null)})
 function flip(d){index=(index+d+series.length)%series.length;show()}
 $('before').onclick=()=>flip(-1);$('after').onclick=()=>flip(1);$('plus').onclick=()=>zoom(1.5);$('minus').onclick=()=>zoom(1/1.5);$('fit').onclick=fit;$('close').onclick=()=>dlg.close()
@@ -264,3 +264,8 @@ function routePins(k){const pin=all('.pin')[k];if(!pin)return;let tag=$('stopTag
 
 
 visitorPins(0);routePins(0)
+
+title.V05='Pine Ridge · Concept view';notes.V05='Two walkers pause at a bend in the forest trail. AI-assisted visualization.'
+title.V04='Wild mushrooms · Concept view';notes.V04='A visitor turns the wheel to compare mushroom caps. AI-assisted visualization.'
+title.V01='Western Xia tombs · Concept view';notes.V01='A translucent guide brings a historical figure into view beside the tombs. AI-assisted visualization.'
+title.V08='Yuehai Wetland · Concept view';notes.V08='Birdwatchers observe an egret from a boat beyond the reeds. AI-assisted visualization.'
