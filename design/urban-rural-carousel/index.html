@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urban–Rural Carousel — Xijing Wang</title>
+<meta name="description" content="Xijing Wang’s collaborative design for a market on rotating platforms spanning a railway in Tembisa, South Africa.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<script src="./main.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to project</a>
+<header><div class="wrap mast">
+<a href="https://wangxijing20.github.io/" class="brand">Xijing Wang</a>
+<button id="menu" aria-expanded="false" aria-controls="portfolio">Menu</button>
+<nav id="portfolio" aria-label="Portfolio"><a href="https://wangxijing20.github.io/">Research</a><a href="https://wangxijing20.github.io/publications/">Publications</a><a href="https://wangxijing20.github.io/projects/">Projects</a><a href="https://wangxijing20.github.io/design/#urban-rural-carousel" aria-current="page">Design</a><a href="https://wangxijing20.github.io/about/">About</a><a href="https://wangxijing20.github.io/cv/">CV</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<div class="intro">
+<div><div class="meta"><i class="disc" aria-hidden="true"></i>Tembisa, South Africa <span></span> 2022</div>
+<h1>Urban–Rural <em>Carousel</em></h1></div>
+<p>We designed a market that spans the railway in Tembisa. As the platforms turn, a restaurant can open onto a bookshop on one side and a fish farm on the other.</p>
+</div>
+<figure class="hero">
+<button class="art" data-caption="Linked platforms over the railway" data-img="1" aria-label="Enlarge original aerial rendering"><img src="media/cover.webp" alt="Aerial rendering of linked circular platforms over the railway, with stepped theatres, stalls and gardens" width="1600" height="828" fetchpriority="high"></button>
+<figcaption><span>Linked platforms over the railway</span><span>Speculative urban design · Team project</span></figcaption>
+</figure>
+<nav class="chapters" aria-label="Project sections">
+<a href="#site">Site</a><a href="#sketches">Iterations</a><a href="#rotation">Rotation</a><a href="#modules">Modules</a><a href="#assembly">Assembly</a><a href="#scenes">Scenes</a>
+</nav>
+<section id="site">
+<div class="head"><h2>Across the railway</h2><p>At the edge of Tembisa, the street grid meets the railway. Six linked discs carry a walking route across the tracks to the fields beyond.</p></div>
+<div class="sitegrid">
+<figure><button class="art" data-img="22"><img src="media/22.webp" width="4400" height="1491" loading="lazy" alt="Regional and local maps locating Tembisa in Gauteng and tracing the railway in red"></button><figcaption>Gauteng, South Africa · The railway edge</figcaption></figure>
+<figure><button class="art" data-img="28"><img src="media/28.webp" width="4400" height="2475" loading="lazy" alt="Site plan with six linked platforms crossing the railway and arrows showing access from both sides"></button><figcaption>Site plan · Six linked discs</figcaption></figure>
+</div>
+<div class="atlas" id="crossing">
+  <div class="atlasbar"><h3>Walking the site</h3>
+    <button class="link" data-img="site-study" data-caption="Site collage · Tembisa">Enlarge site collage</button>
+  </div>
+  <div class="tour">
+    <div class="routeMap">
+      <img src="media/site-study.webp" alt="Site collage showing the circular platforms in a diagonal chain across the railway" width="1565" height="895" loading="lazy">
+      <canvas id="path" width="2348" height="1343" aria-hidden="true"></canvas>
+      <div id="stops" role="group" aria-label="Locations along the crossing"></div>
+    </div>
+    <div class="tourDetail">
+      <button id="tourArt" class="art" data-img="site0" aria-label="Enlarge the selected drawing"></button>
+      <div aria-live="polite"><h4 id="tourTitle"></h4><p id="tourText"></p></div>
+    </div>
+  </div>
+  <div class="tourCtrl"><button id="playTour">Play route</button>
+  <div id="stopNames" role="group" aria-label="Route drawings"></div></div>
+</div>
+</section>
+<section id="sketches">
+<div class="head"><h2>Design iterations</h2><p>We first drew the market as concentric rings, with rural activities in red and urban ones in blue. Dividing the rings into sectors let individual stalls move. We then stacked the decks and linked them with a central lift.</p></div>
+<div class="iterations"><figure><button class="art" data-img="idea0" data-caption="Radial sectors"><img loading="lazy" src="drawings/idea0.svg" width="510" height="455" alt="Four plan studies show how a sector moves between concentric rings."></button><figcaption>Radial sectors</figcaption></figure>
+<figure><button class="art" data-img="idea1" data-caption="Linked platforms"><img loading="lazy" src="drawings/idea1.svg" width="510" height="455" alt="Offset decks share a crossing above the railway."></button><figcaption>Linked platforms</figcaption></figure>
+<figure><button class="art" data-img="idea2" data-caption="Central lift"><img loading="lazy" src="drawings/idea2.svg" width="510" height="455" alt="The lift aligns a room with an opening in the deck."></button><figcaption>Central lift</figcaption></figure></div>
+</section>
+<section id="rotation">
+<div class="head"><h2>Market circulation</h2><p>A turn of the platform brings two entrances together. A second turn extends the covered passage past a third room. The same connections can form a courtyard or a route through the gardens.</p></div>
+<div id="states" class="toggles" role="group" aria-label="Platform positions and room arrangements"></div>
+<div id="circulation">
+<figure><button class="art" data-img="state0" id="model"><img width="860" height="530" src="drawings/state0.svg" alt="Individual stalls"></button><figcaption>Axonometric study <span>Market route in orange</span></figcaption></figure>
+<figure><button class="art" data-img="early" id="eye"><img width="1672" height="941" src="media/early.webp" alt="Market approach"></button><figcaption>Eye-level study <span id="viewLabel">Open plaza</span></figcaption></figure>
+</div>
+<div class="reading" aria-live="polite"><h3 id="stageTitle"></h3><p id="stageText"></p></div>
+</section>
+<section id="modules">
+<div class="head"><h2>Room combinations</h2><p>We drew thirteen arrangements for nine types of room. A pair can share a short walkway, or a market can wrap around two smaller rooms.</p></div>
+<div id="workbench">
+<div class="benchHead"><div id="sizes" role="group" aria-label="Number of rooms"></div><button class="link" data-img="sheet" data-caption="Room types and combinations">Full drawing</button></div>
+<div id="combos" role="group" aria-label="Choose a combination"></div>
+<div class="bench">
+<div class="benchPicture">
+<button class="art" id="preview" data-img="join8" data-caption="A market courtyard"><span id="merged"></span><span id="parts"></span></button>
+<div class="sliderLine"><button id="apart">Separate</button><input type="range" min="0" max="100" value="100" id="join" aria-label="Separate or join the rooms"><button id="together">Join</button></div>
+</div>
+<div class="benchInfo" aria-live="polite"><h3 id="comboTitle"></h3><p id="comboStory"></p><div id="route"></div></div>
+</div>
+</div>
+<div class="archiveTitle"><h3>Module drawings</h3><p>Select a combination to see it in the viewer above.</p></div>
+<div class="matrix">
+<div class="diagram" id="key"><button class="art" data-img="key"><img loading="lazy" src="drawings/key.svg" width="748" height="690" alt="Axonometric catalogue of five rural modules in red and four urban modules in blue"></button></div>
+<div class="diagram" id="pairs"><img loading="lazy" src="drawings/pairs.svg" width="981" height="690" alt="Thirteen combinations of rural and urban modules from pairs to a seven-part chain"></div>
+</div>
+<div class="legend"><span><b class="rural"></b>Rural modules</span><span><b class="urban"></b>Urban modules</span><button class="link" data-img="pairs" data-caption="Module combinations">Enlarge combinations</button></div>
+</section>
+<section id="assembly">
+<div class="head"><h2>Platform assembly</h2><p>A vertical conveyor carries people and goods between decks. Beneath the lowest deck, a second system moves entire rooms along circular and radial tracks.</p></div>
+<div class="stack">
+<div class="diagram" id="stackImage"><button class="art" data-img="stack0"><img loading="lazy" src="drawings/stack0.svg" width="807" height="956" alt="Exploded axonometric of discs at three scales above a transport grid with conveyor and lift details"></button></div>
+<div class="stackRight"><div id="layers" role="group" aria-label="Exploded drawing details"></div><div id="layerText" aria-live="polite"></div></div>
+</div>
+<div class="transfer">
+<figure><button class="art" data-img="transfer"><img src="drawings/transfer.svg" width="430" height="375" alt="Passenger and goods platforms on a central shaft" loading="lazy"></button><figcaption>Vertical transfer</figcaption></figure>
+<div><h3>The lifting sequence</h3><p>A carriage moves a folded room along the track bed. At the selected opening, a lift raises the room to deck level. The walls unfold to form a stall.</p>
+<div class="steps"><figure><button class="art" data-img="lift0"><img src="drawings/lift0.svg" width="345" height="291" loading="lazy" alt="Travel along the track"></button><figcaption>Travel along the track</figcaption></figure><figure><button class="art" data-img="lift1"><img src="drawings/lift1.svg" width="345" height="291" loading="lazy" alt="Align with the opening"></button><figcaption>Align with the opening</figcaption></figure><figure><button class="art" data-img="lift2"><img src="drawings/lift2.svg" width="345" height="291" loading="lazy" alt="Raise the module"></button><figcaption>Raise the module</figcaption></figure><figure><button class="art" data-img="lift3"><img src="drawings/lift3.svg" width="345" height="291" loading="lazy" alt="Open the stall"></button><figcaption>Open the stall</figcaption></figure></div></div></div>
+<div class="sizes"><div><h3>Shelter studies</h3><p>We drew the same three shelters at four radii. At one metre, a canopy shades a table. At twelve metres, it spans a public hall.</p></div>
+<figure><button class="art" data-img="31"><img src="media/31.webp" width="1500" height="817" loading="lazy" alt="Three shelter families compared at radii of one, three, six and twelve metres"></button><figcaption>Early form studies · Four radii</figcaption></figure></div>
+</section>
+<section id="scenes" class="scenes">
+<div class="endtext"><h2>Market day</h2>
+<p>Two visitors cross the market in opposite directions. One comes from town for fresh produce. The other arrives from the fields and stops at a restaurant.</p>
+<p>Their paths cross at a festival on the central platform.</p>
+<div class="dayStudy"><figure><button class="art" data-img="produce" data-caption="Produce stalls" id="dayArt"><img src="media/produce.webp" alt="Fresh vegetables on sale at a curved counter beside the market aisle" width="1672" height="941" loading="lazy"></button><figcaption aria-live="polite" id="dayCaption">Produce stalls</figcaption></figure><div class="dayPick" role="group" aria-label="Market scenes"><button type="button" aria-pressed="true"><img src="media/produce.webp" alt="" width="1672" height="941" loading="lazy"><span>Fresh produce</span></button><button type="button" aria-pressed="false"><img src="media/craft.webp" alt="" width="1672" height="941" loading="lazy"><span>Workshop</span></button><button type="button" aria-pressed="false"><img src="media/festival.webp" alt="" width="1672" height="941" loading="lazy"><span>Festival</span></button></div></div>
+<div class="credits">Tembisa, Gauteng, South Africa<br>August 2022 · Collaborative design<br>HYP Cup theme · Urban–Rural Folding</div></div>
+<figure class="dayBoard"><div class="dayFrame"><button class="art" data-img="market" data-caption="Market day · Reframed collage"><span class="collage"><img src="media/market.webp" width="1086" height="1448" loading="lazy" alt="Festival, classrooms, workshops and market scenes on two crossing routes"><span class="note" style="left:4.511970534069982%;top:2.4861878453038675%;width:12.89134438305709%;height:2.3480662983425415%">Rural edge</span><span class="note" style="left:58.74769797421732%;top:2.4861878453038675%;width:18.60036832412523%;height:2.3480662983425415%">Restaurants</span><span class="note" style="left:31.952117863720076%;top:34.18508287292818%;width:26.335174953959484%;height:2.4171270718232045%">The covered walkway</span><span class="note" style="left:19.152854511970535%;top:41.64364640883978%;width:12.154696132596685%;height:6.2154696132596685%">School<br>visits</span><span class="note" style="left:40.515653775322285%;top:45.71823204419889%;width:19.613259668508288%;height:3.1767955801104972%">Festival square</span><span class="note" style="left:34.34622467771639%;top:65.33149171270718%;width:31.491712707182323%;height:2.0027624309392267%">Growing and processing</span><span class="note" style="left:14.1804788213628%;top:68.99171270718232%;width:16.94290976058932%;height:2.6933701657458564%">Workshops</span><span class="note" style="left:28.545119705340703%;top:74.58563535911603%;width:31.03130755064457%;height:2.0718232044198897%">Fresh produce market</span><span class="note" style="left:82.13627992633518%;top:77.34806629834254%;width:13.167587476979742%;height:2.1408839779005526%">City edge</span></span></button></div><figcaption>Market day · Collage <button class="link" data-img="9" data-caption="Market day · Original composition">Original collage</button></figcaption></figure>
+</section>
+</main>
+<div class="wrap originals"><details><summary>Original project drawings</summary><div><button class="link" data-img="72" data-caption="Radial sectors · Original sketch">Radial sectors</button><button class="link" data-img="73" data-caption="Linked platforms · Original sketch">Linked platforms</button><button class="link" data-img="76" data-caption="Central lift · Original sketch">Central lift</button><button class="link" data-img="5" data-caption="Rotation study">Rotation study</button><button class="link" data-img="3" data-caption="Room catalogue">Room catalogue</button><button class="link" data-img="8" data-caption="Platform assembly">Platform assembly</button><button class="link" data-img="10" data-caption="Conveyor">Conveyor</button><button class="link" data-img="11" data-caption="Lift details">Lift details</button></div></details></div><footer class="wrap"><a href="https://wangxijing20.github.io/design/#urban-rural-carousel">All design projects</a><a href="#top">Back to top</a></footer>
+<dialog id="viewer" aria-labelledby="viewTitle">
+<div class="tools"><span id="viewTitle"></span><button id="less" aria-label="Zoom out">−</button><button id="fit">Fit</button><button id="more" aria-label="Zoom in">+</button><button id="closeView" autofocus>Close</button></div>
+<div id="viewport" tabindex="0" aria-label="Zoomable drawing. Drag or use arrow keys to pan."><div id="paper"><img alt=""></div></div>
+</dialog>
+</body></html>
