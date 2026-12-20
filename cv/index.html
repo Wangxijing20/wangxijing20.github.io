@@ -4,24 +4,165 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <script defer src="/viewer.js"></script>
+  <meta name="description" content="Curriculum vitae of Xijing Wang: education, research, publications and honors.">
   <meta name="theme-color" content="#ffffff">
   <title>CV · Xijing Wang</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="/site.css">
-</head>
-<body>
-  <dialog aria-label="Figure viewer"><div class="zoom-tools"><button aria-label="Zoom out">−</button><button aria-label="Zoom in">+</button><button>Close</button></div><div class="zoom-area" tabindex="0"></div></dialog>
+  <style>:root {
+  --paper: #fff;
+  --ink: #252b2c;
+  --mute: #5b6463;
+  --accent: #426a64;
+  --rule: #d9e0de;
+  --soft: #f2f5f3;
+  --media: #f0f1ef;
+  --max: 1320px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 15px/1.55 Arial, Helvetica, sans-serif;
+}
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+h1, h2, h3, p, figure { margin: 0; }
+h1 { font-size: 48px; line-height: 1.09; font-weight: 500; letter-spacing: -.045em; }
+h2 { font-size: 25px; line-height: 1.2; font-weight: 500; letter-spacing: -.035em; }
+h3 { font-size: 21px; line-height: 1.23; font-weight: 600; letter-spacing: -.026em; }
+
+.skip-link {
+  position: absolute;
+  z-index: 2;
+  top: 8px;
+  left: 8px;
+  padding: 8px 12px;
+  background: var(--paper);
+  transform: translateY(-160%);
+}
+.skip-link:focus { transform: none; }
+.shell { max-width: var(--max); margin: auto; padding: 0 40px; }
+header {
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  border-bottom: 1px solid var(--rule);
+}
+.brand { font-size: 24px; letter-spacing: -.045em; font-weight: 600; white-space: nowrap; }
+nav { display: flex; align-items: center; gap: 30px; }
+nav a { font-size: 14px; padding: 10px 0; position: relative; white-space: nowrap; }
+nav a[aria-current="page"] { color: var(--accent); }
+nav a[aria-current="page"]::after {
+  position: absolute;
+  inset: auto 0 4px;
+  height: 1px;
+  background: var(--accent);
+  content: "";
+}
+
+
+.footer{border-top:1px solid var(--rule);padding:22px 0;font-size:13px;color:var(--mute)}
+main{max-width:938px;margin:48px auto 80px;font:16px/1.54 Arial,Helvetica,sans-serif;overflow-wrap:anywhere}
+main h1,main h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.025em}
+main h1{font-size:39px;margin-bottom:10px}
+main h2{font-size:25px;margin:33px 0 14px;border-bottom:1px solid var(--rule);padding-bottom:6px}
+main h3{font:600 16px/1.45 Arial,sans-serif;letter-spacing:0}
+main a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#a6bcb8}
+main a:hover{text-decoration-color:currentColor}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px}
+aside,.meta,.intro{color:var(--mute);font-size:14px}
+aside{text-align:right;flex:none;font-variant-numeric:tabular-nums}
+article+article{margin-top:19px}
+.meta{margin:2px 0 6px}
+ul{padding-left:19px;margin:5px 0}
+li+li,.award+.award{margin-top:5px}
+.award{display:grid;grid-template-columns:58px 1fr}
+.award time{color:var(--mute);font-variant-numeric:tabular-nums}
+.cite{padding-left:31px;text-indent:-31px;margin:9px 0 14px}
+p+p{margin-top:5px}
+@media(max-width:900px){.shell{padding:0 24px}header{height:auto;padding:20px 0;flex-wrap:wrap;gap:12px}nav{flex-wrap:wrap;gap:0 18px}.row{display:block}aside{text-align:left}main{margin:32px auto 52px}}
+@media(max-width:560px){.shell{padding:0 18px}main{font-size:15px}nav{gap:0 14px}nav a{font-size:12px}main h1{font-size:33px}main h2{font-size:23px}.award{grid-template-columns:48px 1fr}}
+@media print{header,footer,.skip-link{display:none}.shell,main{margin:0;padding:0}main{font:10pt/1.3 Arial}main h1{font-size:21pt}main h2{font-size:14pt;margin:12pt 0 5pt}main h3{font-size:10pt}aside,.meta,.intro{font-size:9pt}article,.cite,.award{break-inside:avoid}h2,h3{break-after:avoid}article+article{margin-top:8pt}main a{text-decoration:none}}
+</style></head><body>
+  
   <a class="skip-link" href="#content">Skip to content</a>
   <div class="shell editorial">
     <header>
-      <a class="brand" href="/">Xijing Wang</a>
+      <a class="brand" href="https://wangxijing20.github.io/">Xijing Wang</a>
       <nav aria-label="Main navigation">
-        <a href="/">Research</a><a href="/publications/">Publications</a><a href="/projects/">Projects</a><a href="/design/">Design</a><a href="/about/">About</a><a href="/cv/" aria-current="page">CV</a>
+        <a href="https://wangxijing20.github.io/">Research</a><a href="https://wangxijing20.github.io/publications/">Publications</a><a href="https://wangxijing20.github.io/projects/">Projects</a><a href="https://wangxijing20.github.io/design/">Design</a><a href="https://wangxijing20.github.io/about/">About</a><a href="https://wangxijing20.github.io/cv/" aria-current="page">CV</a>
       </nav>
     </header>
-    <main id="content" tabindex="-1"><section class="page"><h1>CV</h1></section></main>
-    <footer class="footer"><span>© 2026 Xijing Wang</span></footer>
-  </div>
-</body>
-</html>
+    <main id="content" tabindex="-1"><h1>Curriculum Vitae</h1><p class="intro">Spatial Intelligence · Embodied AI · Human–Robot Interaction · Intelligent Fabrication</p><h2>Education</h2>
+<article>
+<div class="row"><h3>Tsinghua University, Beijing, China</h3><aside>Aug. 2024 – Expected Jun. 2027</aside></div>
+<p>Master of Architecture · GPA 4.00/4.00 · Rank 1/104 · Ranked 1st for 5 consecutive semesters</p></article>
+<article>
+<div class="row"><h3>Tsinghua University, Beijing, China</h3><aside>Aug. 2020 – Jun. 2024</aside></div>
+<p>Bachelor of Architecture · GPA 3.91/4.00 · Rank 5/106 · Ranked 1st in 3 semesters</p></article>
+<h2>Selected Honors &amp; Awards</h2>
+<div class="award"><time>2025</time><span>National Scholarship, Graduate (top 1%)</span></div>
+<div class="award"><time>2023</time><span>National Scholarship, Undergraduate (top 1%)</span></div>
+<div class="award"><time>2024</time><span>Guan Zhaoye Scholarship (3 nominees per cohort)</span></div>
+<div class="award"><time>2023</time><span>Pioneer Scholarship (10 recipients university-wide)</span></div>
+<div class="award"><time>2024</time><span>National First Prize, Chinese Robotics and Artificial Intelligence Competition (CRAIC) — Team Captain (6,200 teams, 700+ universities)</span></div>
+<div class="award"><time>2026</time><span>National First Prize, Golden Rush — PalXRobot Project Lead</span></div>
+<div class="award"><time>2025</time><span>Champion, Tsinghua Design+ International Innovation Competition — Grand Final</span></div>
+<h2>Research Experience</h2>
+<article>
+<div class="row"><h3>Multi-Robot Systems: Hardware Design and Vision-Guided Control</h3><aside>Project Lead</aside></div>
+<p class="meta"><a href="https://wangxijing20.github.io/research/palxrobot/">PalXRobot</a> · <a href="https://github.com/Wangxijing20/PalX_Robot">Code</a> · Project No. 58301000126, RMB 140,000</p>
+<ul><li>Co-designed and built five modular mobile robots; fabricated mechanical components, soldered PCBs, implemented embedded motor control and integrated hardware and software.</li><li>Integrated overhead vision, fisheye correction, AprilTag localization, homography, B-spline trajectory smoothing and multithreaded TCP communication; demonstrated repeatable coordinated execution across five robots.</li></ul></article>
+<article>
+<div class="row"><h3>Backward World Models for Robotic Assembly Skill Learning</h3><aside>Researcher</aside></div>
+<p class="meta"><a href="https://wangxijing20.github.io/research/backforge-world/">BackForge-World</a> · Robotic Assembly Learning · FurnitureBench Simulation · 2026</p>
+<ul><li>Developed BackForge-World, a backward planning framework for assembly skill learning, trained on 300 demonstrations (173,594 transitions) across three FurnitureBench tasks: One-leg, Lamp and Round-table.</li><li>Achieved 20.64% mean complete-assembly success over 3,072 evaluation episodes across six simulation settings (13.31% for behavioral cloning; 12.24% for diffusion policy).</li></ul></article>
+<article>
+<div class="row"><h3>3D Program Synthesis for Executable and Editable Representations</h3><aside>Core Researcher</aside></div>
+<p class="meta"><a href="https://wangxijing20.github.io/research/3d2code/">3D2Code</a> · Collaborative Research · NSFC Young Scientists Fund (Grant No. 52508042, RMB 300,000)</p>
+<ul><li>Co-designed the research framework, model architecture, data and evaluation pipelines to transform 3D point clouds into executable and editable Blender Python programs.</li><li>Applied supervised fine-tuning and execution-grounded reinforcement learning using execution feedback and geometric reconstruction evaluation; execution success rose from 92.5% to 100% and Chamfer distance fell by 5.81%.</li></ul></article>
+<article>
+<div class="row"><h3>Gaze-Conditioned Spatial Decision-Making for Robot Guidance</h3><aside>Project Lead</aside></div>
+<p class="meta"><a href="https://wangxijing20.github.io/research/gaze2guide/">Gaze2Guide</a> · Tsinghua University · National Key R&amp;D Program of China (Grant No. 2022YFC3803800)</p>
+<ul><li>Led the collection and curation of 2.11 million egocentric video frames (19.6 hours) and synchronized gaze data from 40 recordings in 36 participant groups across two real-world exhibition venues.</li><li>Developed and evaluated spatial guidance methods using gaze observations, visit history and environmental topology, with participant-grouped validation across 2,005 next-exhibit transitions.</li></ul></article>
+<article>
+<div class="row"><h3>OpenRSI</h3><aside>Co-Initiator, Robotics &amp; World Models</aside></div>
+<ul><li>Co-defined the Robotics &amp; World Models research agenda: generalist manipulation, precision assembly and autonomous robot self-improvement.</li><li>Proposed benchmarks for generalization to unseen tasks and world-model-based policy evaluation.</li></ul></article>
+<article>
+<div class="row"><h3>CAD–LLM Alignment via Geometry- and Topology-Aware Learning</h3><aside>Core Researcher</aside></div>
+<p class="meta"><a href="https://wangxijing20.github.io/research/cad-alignment/">CAD-Alignment</a> · SSV Global Open Research Program (THUSSV-GORP-202510, RMB 200,000)</p>
+<ul><li>Encoded CAD geometric entities, topology and attributes as DWG/DXF relation graphs; fused pretrained graph and raster features through residual gated fusion for cross-modal CAD–language retrieval.</li><li>Achieved 0.1964 test mean recall versus raster-only (0.1711) and graph-only (0.1642) baselines (+14.8% over raster-only); investigating verifiable CAD editing via FreeCAD recomputation, geometric-effect analysis and feasibility assessment.</li></ul></article>
+<article>
+<div class="row"><h3>HANI KIT: Augmented Reality for Cultural Heritage</h3><aside>Collaborative Project</aside></div>
+<p class="meta"><a href="https://wangxijing20.github.io/research/hani-kit/">Hani Architectural Heritage</a> · Interactive 3D Design · Unity, Vuforia, C#</p>
+<ul><li>Co-developed marker-based AR prototypes for Hani architectural heritage; hand gestures trigger sectional cuts and exploded 3D views of traditional buildings.</li><li>Integrated animated, rigged characters and interactive folk rituals into a digital museum experience through Vuforia recognition, Unity scenes and C# interaction scripts.</li></ul></article>
+<h2>Publications &amp; Manuscripts</h2>
+<h3>Published and accepted publications</h3><p class="meta">* Co-first authors</p>
+<p class="cite">[1] S. Yan*, <strong>X. Wang</strong>*, N. Liu. <a href="https://doi.org/10.1080/13467581.2025.2605783">Knowledge Assessment and Enhancement Pathways for Large Language Model in Architectural Design.</a> Journal of Asian Architecture and Building Engineering, 2025.</p>
+<p class="cite">[2] <strong>X. Wang</strong>*, S. Yan*, N. Liu. <a href="https://wangxijing20.github.io/publications/#peer-reviewed">Benchmarking Large Language Models on Architectural Design Knowledge: Current Capabilities and Future Directions.</a> Proceedings of the 2025 Computational Design Academic Forum (CDAC), 2026, pp. 202–208. ISBN: 978-7-499-01372-8. Invited Oral Presentation.</p>
+<h3>Manuscripts and preprints</h3>
+<p class="cite">[3] P. Zhao, <strong>X. Wang</strong>, X. Wu, X. Li, N. Liu. <a href="https://doi.org/10.2139/ssrn.7540236">How First-Person Visual Crowd Exposure Shapes Exhibition Experience: Evidence from Mobile Eye Tracking in a Real-World Setting.</a> SSRN preprint, 2026.</p>
+<p class="cite">[4] S. Yan, H. Xing, J. Bu, Z. Tong, <strong>X. Wang</strong>. <a href="https://doi.org/10.2139/ssrn.7347219">Script-Mediated Semantic State Modeling for Highly Controllable Interactive Architectural 3D Concept Design: An Agent-Based Approach.</a> SSRN preprint, 2026.</p>
+<h3>Software copyright</h3><p>N. Liu, <strong>X. Wang</strong>. “<a href="https://wangxijing20.github.io/publications/#intellectual-property">OpenArch</a> Architectural LLM Knowledge Base Software.” Computer Software Copyright, China. Registration No. 2025SR0826722; Certificate No. 15482920.</p>
+<h2>Selected International Exchange &amp; Research Programs</h2>
+<article>
+<div class="row"><h3>Tsinghua–MIT Climate and Energy Ventures (CEV)</h3><aside>Selected Participant</aside></div>
+<p>One of three Tsinghua master’s students selected university-wide; developed AI solutions for sustainable building design.</p></article>
+<article>
+<div class="row"><h3>WINTER@AIR 2026 — DISCOVER Lab</h3><aside>AIR, Tsinghua University</aside></div>
+<p>Selected for interdisciplinary AI research training focused on 3D spatial perception and robotic planning.</p></article>
+<article>
+<div class="row"><h3>Tsinghua–Nike Sustainability Fellowship (TNSF)</h3><aside>TNSF Scholar · Student Ambassador</aside></div>
+<p>Led digital fabrication and 3D printing with recycled materials, including Nike Grind; joined exchanges in the US and Indonesia and initiated the 2025 Boston Youth Forum.</p></article>
+<h2>Selected Leadership &amp; Global Engagement</h2>
+<ul><li>Jining Rural Revitalization Association — President · Led 74 members; coordinated fieldwork for 110 students from 20 universities.</li><li>Coordinated rural revitalization projects that mobilized RMB 17.66 million in investment and reactivated 2,986 m² of underused space.</li><li>UN ESCAP Asia-Pacific Forum on Sustainable Development (APFSD), 2026 — Tsinghua delegate and PalXRobot presenter.</li><li>UNFPA China–Kenya Youth Dialogue, 2026 — Youth representative.</li><li>UNICEF Youth Advisory Team, 2026 — Nominee, one of three university-wide at Tsinghua.</li></ul>
+<h2>Technical Skills</h2>
+<p><strong>Robotics &amp; AI</strong> &nbsp; Python · PyTorch · OpenCV · ROS 2 · Isaac Sim · MuJoCo · ESP32</p>
+<p><strong>Design &amp; Prototyping</strong> &nbsp; Rhino/Grasshopper · Blender · AutoCAD · FreeCAD · Unity/Vuforia · C#</p>
+</main><footer class="footer">© 2026 Xijing Wang</footer></div></body></html>
